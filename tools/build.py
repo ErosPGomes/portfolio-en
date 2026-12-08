@@ -63,8 +63,8 @@ PROJECTS = [
        brief="A new look for a pest control, drain cleaning and event-structure company: red, black and sand, with isometric 3D illustrations for each service. Educational carousels explain the problem before selling the visit.",
        industry="Home & business services", platform="Instagram · Meta Ads", formats="Feed · Carousel",
        tags=["Photoshop", "AI 3D illustration", "Carousel design"]),
-  dict(key="education", title="After-School Tutoring: Black Friday Campaign",
-       brief="Black Friday campaign for an after-school tutoring franchise: statics and short motion videos with licensed characters from a classic Brazilian comic (used with authorization), aimed at parents of young kids.",
+  dict(key="education", title="After-School Tutoring: Campaign Ads",
+       brief="Paid social for two units of an after-school tutoring franchise, campaign after campaign: Children's Day, the end-of-year \"final stretch\" push, robotics and coding classes, and Black Friday. Loud yellow, magenta and purple with real kids' photos, aimed at parents. Some pieces and short motion videos use licensed characters from a classic Brazilian comic (with authorization).",
        industry="Education / franchise", platform="Meta Ads · Instagram", formats="Feed · Stories · Motion",
        tags=["Photoshop", "After Effects", "Campaign design"]),
 ]
