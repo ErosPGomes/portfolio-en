@@ -118,6 +118,8 @@ footer{padding:28px 0 40px;font-size:14px;color:var(--graphite)}
 .lb.on{display:flex}
 .lb figure{max-width:92vw;max-height:86vh;display:flex;flex-direction:column;align-items:center;gap:10px}
 .lb img,.lb video{max-width:92vw;max-height:80vh;width:auto;height:auto;border-radius:8px;object-fit:contain}
+.lb .long{max-height:82vh;overflow-y:auto;border-radius:8px;overscroll-behavior:contain}
+.lb .long img{max-height:none;max-width:min(1100px,86vw);width:auto;border-radius:0;display:block}
 .lb figcaption{color:#cfc8bb;font-size:14px}
 .lb button{position:absolute;background:#ffffff1a;color:#fff;border:0;width:48px;height:48px;border-radius:50%;font-size:22px;cursor:pointer}
 .lb button:hover{background:#ffffff33}

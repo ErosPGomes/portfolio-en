@@ -7,6 +7,26 @@ man = json.load(open(os.path.join(ROOT, "assets/work/manifest.json"), encoding="
 E = html.escape
 
 PROJECTS = [
+  dict(key="nursing", title="US Nursing Career Program: Webinar Ads, Carousels & Reels",
+       brief="Ads for a mentorship that guides Brazilian nurses through licensing and getting hired in the United States. Each offer runs in many A/B variations (hook, model, layout). There is a 6-slide carousel with a progress bar that explains the steps in order, editorial statics over AI-generated hospital scenes, and Reels: hook tests, talking-head clips and split-screen nurse testimonials.",
+       industry="Career services · US market", platform="Meta Ads · Instagram", formats="Feed · Stories · Carousel · Reels",
+       tags=["Photoshop", "AI image direction", "Premiere Pro", "A/B creative testing"]),
+  dict(key="saas", title="SEO SaaS: Link-Building Ads",
+       brief="Ads for a link-building platform. Dark layouts with iridescent 3D objects generated and refined with AI, glass-style carousel cards, and isolated renders the team reuses across campaigns.",
+       industry="Tech / SaaS", platform="Paid social", formats="Feed · Carousel",
+       tags=["Photoshop", "AI 3D visuals", "Carousel design"]),
+  dict(key="ai", title="AI-Assisted Image Workflow",
+       brief="How I use AI without losing the real product. For a tools retailer, a phone photo taken in the store is cut out, placed in a generated scene, and finished as the ad. For a kids' therapy center and a nursing program, I built libraries of AI scenes with consistent settings, uniforms and light, so dozens of ads look like one photo shoot.",
+       industry="Process, across clients", platform="Meta Ads", formats="Store photo → AI scene → ad",
+       tags=["AI image generation", "Photoshop", "Retouching", "Art direction"]),
+  dict(key="web", title="Landing Pages & Websites",
+       brief="Pages I designed and built. For the nursing mentorship I rebuilt the WordPress site as a fast static site and made its funnel pages (webinar, masterclass, diagnosis, app download). I also made lead pages for two clinics, a barber, a private school, a lash-designer community and a fine-dining restaurant. Click a page to see it in full, desktop and mobile.",
+       industry="Healthcare · education · services", platform="Web", formats="Desktop · Mobile",
+       tags=["HTML/CSS", "Responsive design", "Landing page UX", "AI-assisted coding"]),
+  dict(key="aesthetics", title="Aesthetics Clinic: Premium Treatment Ads",
+       brief="Ads for an aesthetics clinic and lash studio: lip filler, botox, nose contouring, before-and-after. A brown and gold palette, serif type and AI-assisted imagery keep a premium look across many test variations.",
+       industry="Beauty / aesthetics", platform="Meta Ads · Instagram", formats="Feed · Stories",
+       tags=["Photoshop", "AI image direction", "A/B variations"]),
   dict(key="torkair", title="Power Tools Retailer: Promo Ads",
        brief="Weekly promo ads for a store selling welders, compressors and shop equipment. Two visual systems for the same catalog, a blue industrial look and a black-and-yellow one, adapted to feed and stories. Black Friday Reels feature the store's salesman, with price overlays added in the edit.",
        industry="Retail / e-commerce", platform="Meta Ads (Instagram, Facebook)", formats="1080×1080 · 1080×1920 · Reels",
@@ -31,6 +51,22 @@ PROJECTS = [
        brief="Ads selling private and corporate events at a fine-dining restaurant set in a historic house. Dark photography, gold accents and serif type match the room and the price point.",
        industry="Hospitality", platform="Meta Ads · Instagram", formats="Feed · Stories · Reels",
        tags=["Photoshop", "Art direction"]),
+  dict(key="accounting", title="Accounting Firms: Social Content Systems",
+       brief="Social content for two accounting firms, each with its own system: navy and orange for one, blue, green and orange with 3D icons for the other. Carousels turn tax changes (Brazil's 2027 tax reform, new limits for small businesses, which tax regime a doctor should choose) into clear step-by-step posts.",
+       industry="Professional services / B2B", platform="Instagram", formats="Feed · Carousel",
+       tags=["Photoshop", "Carousel design", "3D icons", "Layout systems"]),
+  dict(key="fitness", title="Cross-Training Gym: Social & Reels Ad",
+       brief="Feed, stories and a Reels ad for a cross-training gym. Black and neon green, the logo's shape used as a frame, and real photos from the gym. Series for beginners, a 30-day summer challenge, events and pricing posts.",
+       industry="Fitness", platform="Instagram · Meta Ads", formats="Feed · Stories · Reels",
+       tags=["Photoshop", "Premiere Pro", "Motion graphics"]),
+  dict(key="services", title="Pest Control & Sanitation: New Social Look",
+       brief="A new look for a pest control, drain cleaning and event-structure company: red, black and sand, with isometric 3D illustrations for each service. Educational carousels explain the problem before selling the visit.",
+       industry="Home & business services", platform="Instagram · Meta Ads", formats="Feed · Carousel",
+       tags=["Photoshop", "AI 3D illustration", "Carousel design"]),
+  dict(key="education", title="After-School Tutoring: Black Friday Campaign",
+       brief="Black Friday campaign for an after-school tutoring franchise: statics and short motion videos with licensed characters from a classic Brazilian comic (used with authorization), aimed at parents of young kids.",
+       industry="Education / franchise", platform="Meta Ads · Instagram", formats="Feed · Stories · Motion",
+       tags=["Photoshop", "After Effects", "Campaign design"]),
 ]
 
 BRANDS = [
@@ -50,7 +86,7 @@ def tile(item, group, cap):
     if item["type"] == "video":
         return (f'<button class="phone" data-group="{group}" data-video="assets/work/{item["src"]}" data-cap="{E(cap)}" aria-label="Play video: {E(cap)}">'
                 f'<video muted loop playsinline preload="none" poster="assets/work/{item["poster"]}" data-src="assets/work/{item["src"]}" width="{item["w"]}" height="{item["h"]}"></video></button>')
-    return (f'<button class="tile" data-group="{group}" data-full="assets/work/{item["src"]}" data-cap="{E(cap)}" data-alt="{E(cap)} ad">'
+    return (f'<button class="tile" data-group="{group}" data-full="assets/work/{item.get("full", item["src"])}" data-cap="{E(cap)}" data-alt="{E(cap)} ad">'
             f'<img src="assets/work/{item["src"]}" alt="{E(cap)} ad" loading="lazy" width="{item["w"]}" height="{item["h"]}"></button>')
 
 def project(p):
@@ -73,7 +109,7 @@ def project(p):
     </dl>
   </div>
   <div class="rail" tabindex="0" aria-label="{E(p["title"])} creatives">{rail}</div>
-  <p class="rail-hint">{len(imgs)} statics{f" · {len(vids)} videos" if vids else ""} · scroll sideways or click to enlarge</p>
+  <p class="rail-hint">{len(imgs)} {"page views" if p["key"] == "web" else "statics"}{f" · {len(vids)} videos" if vids else ""} · scroll sideways or click to enlarge</p>
 </article>'''
 
 def brand(b):

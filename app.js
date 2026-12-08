@@ -9,7 +9,9 @@
     const cap = el.dataset.cap || '';
     const media = el.dataset.video
       ? `<video src="${el.dataset.video}" controls autoplay loop playsinline></video>`
-      : `<img src="${el.dataset.full}" alt="${el.dataset.alt || ''}">`;
+      : el.dataset.full.includes('_full.')
+        ? `<div class="long" tabindex="0"><img src="${el.dataset.full}" alt="${el.dataset.alt || ''}"></div>`
+        : `<img src="${el.dataset.full}" alt="${el.dataset.alt || ''}">`;
     fig.innerHTML = media + `<figcaption>${cap} ${group.length > 1 ? `· ${idx + 1} / ${group.length}` : ''}</figcaption>`;
   }
   function open(el) {
