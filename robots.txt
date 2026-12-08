@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://erospgomes.github.io/portfolio-en/sitemap.xml
+Sitemap: https://portfolio.erosgomes.com.br/sitemap.xml
