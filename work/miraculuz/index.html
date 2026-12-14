@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Miraculuz · Naming and identity for a bakery · Erosnei Pereira Rosa</title>
+<meta name="description" content="Miraculuz by Elaine Luz case study (2023–2024): naming, strategy and visual identity for a bakery. A miracle, a light, and a star as the dot on the i. Menu, packaging system and social templates.">
+<style>@font-face{font-family:"Bricolage Grotesque";src:url("/assets/fonts/bricolage-grotesque-var-latin.woff2") format("woff2");font-weight:200 800;font-stretch:75% 100%;font-display:swap}@font-face{font-family:"Libre Franklin";src:url("/assets/fonts/libre-franklin-var-latin.woff2") format("woff2");font-weight:100 900;font-display:swap}</style>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://portfolio.erosgomes.com.br/work/miraculuz/">
+<meta property="og:title" content="Miraculuz · Naming and identity for a bakery · Erosnei Pereira Rosa">
+<meta property="og:description" content="Miraculuz by Elaine Luz case study (2023–2024): naming, strategy and visual identity for a bakery. A miracle, a light, and a star as the dot on the i. Menu, packaging system and social templates.">
+<meta property="og:image" content="https://portfolio.erosgomes.com.br/assets/cases/miraculuz.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+  :root{
+    --papel:#f4f1ea; --tinta:#2b2622; --grafite:#6b645c; --carimbo:#cf3a2b; --carimbo-texto:#a3281c; --verniz:#dfdace;
+    --f-display:"Bricolage Grotesque","Arial Narrow",sans-serif;
+    --f-body:"Libre Franklin",-apple-system,"Segoe UI",Roboto,sans-serif;
+    --gutter:24px; --sec:clamp(72px,10vw,144px); --ease:cubic-bezier(.22,1,.36,1); --larg:1400px; --gap:clamp(8px,1.2vw,16px);
+    --mz-uv:#8742F4; --mz-lilas:#CEB3F2; --mz-framb:#D92D5C; --mz-caram:#F7AF22;
+    --mz-ceu:#0597F2; --mz-lima:#CEFF88; --mz-rosa:#E880AC; --mz-pessego:#FFD2B6; --mz-noite:#2a1250;
+  }
+  *{box-sizing:border-box;margin:0}
+  body{background:var(--papel);color:var(--tinta);font:300 17px/1.6 var(--f-body)}
+  img{display:block;width:100%;height:auto}
+  a{color:inherit}
+  .wrap{width:min(var(--larg),100% - 2*var(--gutter));margin-inline:auto}
+
+  .topo{position:sticky;top:0;z-index:10;background:color-mix(in oklab,var(--papel) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--verniz)}
+  .topo .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
+  .marca-eros{font:800 15px var(--f-display);letter-spacing:.02em;text-decoration:none}
+  .topo nav{display:flex;gap:28px;font:600 11px var(--f-body);letter-spacing:.14em;text-transform:uppercase}
+  .topo nav a{text-decoration:none;color:var(--grafite)}
+  .cta-topo{font:600 11px var(--f-body);letter-spacing:.12em;text-transform:uppercase;color:var(--carimbo-texto);border:1px solid var(--carimbo);padding:9px 14px;text-decoration:none}
+
+  .abre{padding:clamp(40px,7vw,96px) 0 clamp(32px,5vw,64px)}
+  .folio{display:flex;justify-content:space-between;font:600 11px var(--f-body);letter-spacing:.16em;text-transform:uppercase;color:var(--grafite);margin-bottom:clamp(28px,5vw,56px)}
+  .folio a{text-decoration:none}
+  h1{font:800 clamp(52px,11.4vw,176px)/.86 var(--f-display);letter-spacing:-.02em;text-transform:uppercase;position:relative}
+  h1 .brilho{display:inline-block;width:.42em;margin-left:.04em;vertical-align:.52em}
+  h1 .brilho img{width:100%}
+  @media (prefers-reduced-motion:no-preference){
+    h1 .brilho img{animation:pisca 3.2s var(--ease) infinite;transform-origin:center}
+  }
+  @keyframes pisca{0%,100%{transform:scale(1) rotate(0)}45%{transform:scale(1.18) rotate(18deg)}55%{transform:scale(.86) rotate(12deg)}}
+  .lede{display:grid;grid-template-columns:1fr;gap:32px;margin-top:clamp(28px,4vw,48px)}
+  .lede p{font-size:clamp(18px,1.6vw,22px);max-width:36ch;line-height:1.45}
+  .ficha{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 32px;align-content:start;border-top:1px solid var(--tinta);padding-top:16px}
+  .ficha dt{font:600 10px var(--f-body);letter-spacing:.16em;text-transform:uppercase;color:var(--grafite)}
+  .ficha dd{font:400 15px/1.4 var(--f-body)}
+  @media(min-width:900px){.lede{grid-template-columns:1.1fr 1fr;align-items:end}}
+
+  .mod{margin-top:var(--gap)}
+  .mod.full img{aspect-ratio:16/9;object-fit:cover}
+  .par{display:grid;grid-template-columns:1fr;gap:var(--gap)}
+  .par img{aspect-ratio:4/5;object-fit:cover}
+  @media(min-width:700px){.par{grid-template-columns:1fr 1fr}}
+
+  .texto{padding:var(--sec) 0}
+  .texto .wrap{display:grid;grid-template-columns:1fr;gap:16px 48px}
+  .num{font:600 11px var(--f-body);letter-spacing:.16em;text-transform:uppercase;color:var(--carimbo-texto)}
+  h2{font:800 clamp(32px,4.4vw,60px)/1 var(--f-display);letter-spacing:-.01em;text-transform:uppercase}
+  .texto p{max-width:58ch}
+  .texto p+p{margin-top:1em}
+  @media(min-width:900px){.texto .wrap{grid-template-columns:4fr 7fr}.texto .num{grid-column:1/-1}}
+
+  /* naming: a equação */
+  .naming{background:var(--mz-pessego);color:var(--mz-noite);padding:clamp(40px,7vw,110px) clamp(20px,4vw,72px);display:grid;gap:clamp(32px,5vw,72px);justify-items:center;text-align:center}
+  .naming .eq{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:clamp(12px,3vw,48px)}
+  .naming .termo b{display:block;font:800 clamp(40px,6.4vw,104px)/.9 var(--f-display);text-transform:uppercase;letter-spacing:-.02em;color:var(--mz-uv)}
+  .naming .termo span{display:block;margin:12px auto 0;font:400 14px/1.5 var(--f-body);max-width:26ch}
+  .naming .op{font:300 clamp(40px,5vw,80px)/1 var(--f-body);color:var(--mz-uv)}
+  .naming .res{width:min(640px,100%)}
+
+  /* simbolo: da luz ao selo */
+  .conceito{display:grid;grid-template-columns:repeat(2,1fr);gap:0;background:var(--mz-lilas);padding:clamp(32px,5vw,80px) clamp(16px,3vw,48px)}
+  .conceito .ic{position:relative;padding:clamp(12px,1.6vw,24px);text-align:center}
+  .conceito .ic .fig{height:clamp(88px,9vw,132px);display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+  .conceito .ic .fig img{height:100%;width:auto;max-width:100%;object-fit:contain}
+  .conceito h3{font:800 clamp(18px,1.6vw,24px)/1.1 var(--f-display);text-transform:uppercase;color:var(--mz-noite)}
+  .conceito p{font-size:14px;line-height:1.5;max-width:24ch;margin:8px auto 0;color:#4b3a6b}
+  @media(min-width:900px){
+    .conceito{grid-template-columns:repeat(4,1fr);align-items:start}
+    .conceito .ic:not(:last-child)::after{content:"→";position:absolute;right:-.4em;top:clamp(44px,4.5vw,66px);font:300 34px/1 var(--f-body);color:var(--mz-uv);transform:translateY(-50%)}
+  }
+  .js .anim:not(.vivo) .ic{opacity:0;transform:translateY(16px)}
+  .anim .ic{transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:calc(var(--i) * 220ms)}
+
+  /* prisma (vídeo com pôster estático) */
+  .prisma{background:var(--mz-noite);aspect-ratio:16/9;overflow:hidden}
+  .prisma video{display:block;width:100%;height:100%;object-fit:cover}
+
+  /* paleta em mosaico */
+  .paleta{display:grid;grid-template-columns:repeat(2,1fr);gap:0;margin-top:var(--gap)}
+  .cor{position:relative;padding:clamp(16px,2.2vw,32px);min-height:clamp(160px,22vw,340px);display:flex;flex-direction:column;justify-content:space-between;font:400 13px/1.5 var(--f-body)}
+  .cor b{font:600 clamp(15px,1.4vw,20px)/1.2 var(--f-body)}
+  .cor .tipo{font:600 10px var(--f-body);letter-spacing:.16em;text-transform:uppercase;opacity:.75;display:block;margin-top:4px}
+  .cor dl{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;margin-top:24px}
+  .cor dt{opacity:.7}
+  .cor.g{grid-column:span 2}
+  .cor:not(.g) dl{grid-template-columns:1fr;gap:0}
+  .cor:not(.g) dt{margin-top:8px;font-size:11px}
+  .cor dd{white-space:nowrap}
+  @media(min-width:900px){
+    .paleta{grid-template-columns:repeat(8,1fr)}
+    .cor{grid-column:span 1}
+    .cor.g{grid-column:span 4;min-height:clamp(300px,30vw,440px)}
+    .cor.d{grid-column:span 2}
+  }
+  .claro{color:var(--mz-noite)} .escuro{color:#fff}
+
+  .replay{position:absolute;right:16px;bottom:14px;font:600 11px var(--f-body);letter-spacing:.14em;text-transform:uppercase;background:none;border:0;cursor:pointer;color:inherit;opacity:.8;padding:8px}
+  .replay:hover{opacity:1}
+
+  /* manifesto */
+  .manifesto{background:var(--mz-uv);color:var(--mz-lima);padding:clamp(56px,9vw,140px) clamp(20px,5vw,80px);display:grid;gap:clamp(32px,5vw,64px);justify-items:start}
+  .manifesto p{font:800 clamp(30px,5.2vw,84px)/1 var(--f-display);text-transform:uppercase;letter-spacing:-.01em}
+  .manifesto p span{display:block}
+  .manifesto img{width:min(520px,80%)}
+
+  .nota{font:400 12px/1.6 var(--f-body);color:var(--grafite);max-width:70ch;padding:32px 0 0}
+  .fim{padding:var(--sec) 0;border-top:1px solid var(--verniz);margin-top:var(--sec)}
+  .fim .wrap{display:grid;gap:32px}
+  .fim a.grande{font:800 clamp(28px,4vw,52px)/1 var(--f-display);text-transform:uppercase;text-decoration:none;color:var(--carimbo-texto)}
+  .navcase{display:flex;justify-content:space-between;gap:16px;font:600 11px var(--f-body);letter-spacing:.14em;text-transform:uppercase}
+  .navcase a{text-decoration:none}
+
+  @media (prefers-reduced-motion:no-preference){
+    .js .rv{opacity:0;transform:translateY(24px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+    .js .rv.on{opacity:1;transform:none}
+  }
+  @media (prefers-reduced-motion:reduce){.js .anim:not(.vivo) .ic{opacity:1;transform:none}}
+  :focus-visible{outline:2px solid var(--carimbo);outline-offset:3px}
+  @media(max-width:700px){.topo nav{display:none}}
+
+  /* dica de rolagem: mostra que o projeto continua abaixo */
+  .rolar{position:fixed;left:50%;bottom:clamp(16px,3vh,28px);z-index:20;transform:translateX(-50%);display:flex;align-items:center;gap:10px;padding:10px 16px 10px 18px;border-radius:999px;background:var(--tinta);color:var(--papel);font:600 11px var(--f-body);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;white-space:nowrap;box-shadow:0 8px 24px rgba(0,0,0,.18);transition:opacity .5s var(--ease),transform .5s var(--ease)}
+  .rolar svg{width:14px;height:14px;flex:none}
+  .rolar.some{opacity:0;transform:translate(-50%,16px);pointer-events:none}
+  @media (prefers-reduced-motion:no-preference){
+    .rolar svg{animation:pula 1.6s var(--ease) infinite}
+  }
+  @keyframes pula{0%,100%{transform:translateY(-2px)}50%{transform:translateY(4px)}}
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <div class="wrap">
+    <a class="marca-eros" href="/">EROSNEI PEREIRA ROSA.</a>
+    <nav aria-label="Main"><a href="/#work">Case studies</a><a href="/#other">Other work</a><a href="/#about">About</a></nav>
+    <a class="cta-topo" href="mailto:eros.pgomes@gmail.com">Get in touch →</a>
+  </div>
+</header>
+
+<main>
+  <a class="rolar" href="#continua" aria-label="Scroll to see the project">Scroll to see the project<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  <section class="abre">
+    <div class="wrap">
+      <div class="folio"><a href="/#work">← Case studies</a><span>Case 03 / 05</span></div>
+      <h1>Miraculuz<span class="brilho" aria-hidden="true"><img src="img/estrela.webp" width="600" height="610" alt=""></span></h1>
+      <div class="lede">
+        <p>Naming, strategy and visual identity for Elaine Luz's bakery. A miracle, a light, and a star as the dot on the “i”, which opens into a prism of colors as varied as the recipes in the shop.</p>
+        <dl class="ficha">
+          <div><dt>Client</dt><dd>Elaine Luz, bakery and confectionery</dd></div>
+          <div><dt>Sector</dt><dd>Food · bakery</dd></div>
+          <div><dt>Deliverables</dt><dd>Naming, strategy, logo, brand guide, menu, packaging, social templates</dd></div>
+          <div><dt>Year</dt><dd>2023 — 2024</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <figure class="mod full rv"><img src="img/p01_capa.webp" width="2000" height="1125" alt="Miraculuz by Elaine Luz logo in ultraviolet on a peach background" fetchpriority="high"></figure>
+    <figure class="mod full rv"><img src="img/01_storefront_16x9.webp" width="1376" height="768" loading="lazy" alt="Lilac dollhouse-style storefront with a scalloped ultraviolet awning and the Miraculuz logo in gold, a window full of sweets at dusk"></figure>
+    <div class="par mod rv">
+      <img src="img/h1_p1_chefe_batedeira.webp" width="928" height="1152" loading="lazy" alt="Smiling baker in a white chef's jacket with the embroidered M monogram, leaning on the counter next to a lilac mixer and a cake">
+      <img src="img/h2_p2_confeitando_bolo_lilas.webp" width="928" height="1152" loading="lazy" alt="Baker in a lilac apron piping buttercream flowers on a lilac cake on a turntable">
+    </div>
+  </div>
+
+  <section class="texto rv">
+    <div class="wrap">
+      <span class="num">01 — The brief</span>
+      <h2>Seven years of baking. The brand hadn't kept up.</h2>
+      <div>
+        <p>The bakery grew out of Elaine's passion and hard work, and became known for its flavor, personal service and custom orders. After seven years, the identity no longer matched the size of the business or its plans to grow.</p>
+        <p>The project started with the name. It had to tell the founder's story of overcoming hardship and speak to the core audience, women aged 30 to 50, in a market full of browns, greens and pastels.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="texto rv">
+    <div class="wrap">
+      <span class="num">02 — Naming</span>
+      <h2>A miracle with a last name.</h2>
+      <div>
+        <p><em>Miraculum</em> is Latin for “miracle”: Elaine's life had many challenges, and she overcame them with work, dedication and love for the kitchen. <em>Luz</em> is her last name, and also Portuguese for light, the light that leaves the stars and crosses the universe to reach our eyes.</p>
+        <p>Together they become Miraculuz: a promise of sweet, bright little miracles in every creation.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section class="naming rv" aria-label="How the name was built">
+      <div class="eq">
+        <div class="termo"><b>Miraculum</b><span>Latin for miracle. Overcoming.</span></div>
+        <div class="op" aria-hidden="true">+</div>
+        <div class="termo"><b>Luz</b><span>Elaine's last name. The light that comes from the stars.</span></div>
+      </div>
+      <div class="op" aria-hidden="true">=</div>
+      <div class="res"><img src="img/logo.webp" width="1200" height="280" loading="lazy" alt="Miraculuz by Elaine Luz logo"></div>
+    </section>
+  </div>
+
+  <section class="texto rv">
+    <div class="wrap">
+      <span class="num">03 — Symbol</span>
+      <h2>The star on the “i”.</h2>
+      <div>
+        <p>The detail that makes the difference: the dot on the “i” takes the symbolic shape of light, a four-pointed star. It becomes the sparkle on the M monogram and the center of the seal, whose scalloped edge comes from a candy cup.</p>
+        <p>The archetype is the Magician, with the Creator as secondary: someone who takes everyday ingredients and turns them into something extraordinary.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section class="conceito mod anim" aria-label="From light to seal">
+      <div class="ic" style="--i:0"><div class="fig"><img src="img/estrela.webp" width="600" height="610" alt=""></div><h3>Luz</h3><p>A four-pointed star. The last name and the promise.</p></div>
+      <div class="ic" style="--i:1"><div class="fig"><img src="img/logo.webp" width="1200" height="280" alt=""></div><h3>Wordmark</h3><p>The star becomes the dot on the “i” in the middle of the name.</p></div>
+      <div class="ic" style="--i:2"><div class="fig"><img src="img/monograma.webp" width="1200" height="797" alt=""></div><h3>Monogram</h3><p>The M sparkles. It signs embroidery, cake toppers and the social profile.</p></div>
+      <div class="ic" style="--i:3"><div class="fig"><img src="img/selo.webp" width="1200" height="1200" alt=""></div><h3>Seal</h3><p>The star inside the candy cup. It seals boxes and packs.</p></div>
+    </section>
+    <figure class="mod full rv"><img src="img/manual_20.webp" width="2000" height="1125" loading="lazy" alt="Miraculuz logo in lime green on ultraviolet"></figure>
+    <figure class="mod full rv"><img src="img/manual_19.webp" width="2000" height="1125" loading="lazy" alt="Brand guide page with monogram, seal and manifesto cards on peach"></figure>
+  </div>
+
+  <section class="texto rv">
+    <div class="wrap">
+      <span class="num">04 — Typography</span>
+      <h2>1970s swashes.</h2>
+      <p>The wordmark uses Magic Retro: serifs and swash glyphs that look like hand-painted lettering, recalling the 1970s and adding to the brand's sense of magic. Philosopher and Paralucent support it in headings and text.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <figure class="mod full rv"><img src="img/manual_15.webp" width="2000" height="1125" loading="lazy" alt="Brand guide page presenting the primary typeface, Magic Retro"></figure>
+  </div>
+
+  <section class="texto rv">
+    <div class="wrap">
+      <span class="num">05 — Color</span>
+      <h2>Light that turns into a prism.</h2>
+      <div>
+        <p>The base is Ultra Violet, Pantone's Color of the Year in 2018. It mixes the calm of blue with the energy of red, speaks of creativity and magic, and stands out in a market of browns and pastels.</p>
+        <p>The other colors come from the prism. White light splits into many colors, just as the shop's recipes come from the many cultures of a diverse Brazil.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <figure class="prisma mod rv">
+      <video autoplay muted loop playsinline preload="metadata" poster="img/prisma_p1.webp" aria-label="A beam of white light passes through a glass prism and splits into the Miraculuz colors">
+        <source src="img/prisma.mp4" type="video/mp4">
+      </video>
+    </figure>
+
+    <div class="paleta rv" role="list" aria-label="Miraculuz color palette">
+      <div role="listitem" class="cor g escuro" style="background:var(--mz-uv)"><div><b>Ultra Violet</b><span class="tipo">Primary</span></div><dl><dt>Pantone</dt><dd>2665 C</dd><dt>RGB</dt><dd>135 · 66 · 244</dd><dt>HEX</dt><dd>#8742F4</dd></dl></div>
+      <div role="listitem" class="cor g claro" style="background:var(--mz-lilas)"><div><b>Lilac</b><span class="tipo">Primary</span></div><dl><dt>Pantone</dt><dd>264 C</dd><dt>RGB</dt><dd>206 · 179 · 242</dd><dt>HEX</dt><dd>#CEB3F2</dd></dl></div>
+      <div role="listitem" class="cor d escuro" style="background:var(--mz-framb)"><div><b>Raspberry</b><span class="tipo">Secondary</span></div><dl><dt>Pantone</dt><dd>2040 C</dd><dt>HEX</dt><dd>#D92D5C</dd></dl></div>
+      <div role="listitem" class="cor claro" style="background:var(--mz-caram)"><div><b>Caramel</b><span class="tipo">Secondary</span></div><dl><dt>Pantone</dt><dd>4008 C</dd><dt>HEX</dt><dd>#F7AF22</dd></dl></div>
+      <div role="listitem" class="cor escuro" style="background:var(--mz-ceu)"><div><b>Sky</b><span class="tipo">Secondary</span></div><dl><dt>Pantone</dt><dd>2171 C</dd><dt>HEX</dt><dd>#0597F2</dd></dl></div>
+      <div role="listitem" class="cor claro" style="background:var(--mz-lima)"><div><b>Lime</b><span class="tipo">Secondary</span></div><dl><dt>Pantone</dt><dd>373 C</dd><dt>HEX</dt><dd>#CEFF88</dd></dl></div>
+      <div role="listitem" class="cor claro" style="background:var(--mz-rosa)"><div><b>Bubblegum</b><span class="tipo">Secondary</span></div><dl><dt>Pantone</dt><dd>204 C</dd><dt>HEX</dt><dd>#E880AC</dd></dl></div>
+      <div role="listitem" class="cor d claro" style="background:var(--mz-pessego)"><div><b>Peach</b><span class="tipo">Background</span></div><dl><dt>RGB</dt><dd>255 · 210 · 182</dd><dt>HEX</dt><dd>#FFD2B6</dd></dl></div>
+    </div>
+    <figure class="mod full rv"><img src="img/p02_combinacoes.webp" width="2000" height="1125" loading="lazy" alt="Official pairings: purple logo on peach, blue monogram on lime, purple seal on lime and raspberry monogram on caramel"></figure>
+  </div>
+
+  <section class="texto rv">
+    <div class="wrap">
+      <span class="num">06 — System</span>
+      <h2>Sparkle everywhere.</h2>
+      <p>Monogram and star alternate in a pattern that lines boxes, papers and backgrounds. Seal and monogram come in the official color pairings for stickers, toppers and labels.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <figure class="mod full rv"><img src="img/p03_padrao.webp" width="2000" height="1125" loading="lazy" alt="Pattern with the M monogram and stars in lilac on ultraviolet"></figure>
+    <div class="par mod rv">
+      <img src="img/p09_padrao_4x5.webp" width="1600" height="2000" loading="lazy" alt="Monogram pattern in ultraviolet on lilac">
+<img src="img/04_macaron_box_4x5.webp" width="928" height="1152" loading="lazy" alt="Open lilac drawer box with colorful macarons and the ultraviolet M pattern inside">
+    </div>
+    <figure class="mod full rv"><img src="img/p04_selos.webp" width="2000" height="1125" loading="lazy" alt="Seals and monograms in blue on lime, raspberry on caramel and purple on peach"></figure>
+    <div class="par mod rv">
+      <img src="img/11_sticker_sheet_4x5.webp" width="928" height="1152" loading="lazy" alt="Die-cut stickers of the seal, monogram and logo in the color pairings, on a marble counter with sprinkles">
+      <img src="img/07_cupcake_toppers_4x5.webp" width="928" height="1152" loading="lazy" alt="Cupcakes on a lilac cake stand with round monogram and seal toppers">
+    </div>
+  </div>
+
+  <section class="texto rv">
+    <div class="wrap">
+      <span class="num">07 — In the shop</span>
+      <h2>A dollhouse.</h2>
+      <p>The proposal for the space follows a dollhouse style: lilac paneling, peach and ultraviolet details, nostalgia and warmth, a setting made to be photographed and shared. Staff in chef's jackets and aprons with the embroidered monogram, sealed boxes in the window.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="par mod rv">
+      <img src="img/02_interior_4x5.webp" width="928" height="1152" loading="lazy" alt="Bakery interior with lilac paneling, peach walls, ultraviolet velvet chairs, a cake display and the seal in neon on the wall">
+      <img src="img/10_uniform_4x5.webp" width="928" height="1152" loading="lazy" alt="White chef's jacket with ultraviolet piping and a lilac apron with the embroidered monogram, hanging on a kitchen hook">
+    </div>
+    <div class="par mod rv">
+      <img src="img/h3_p3_close_maos_mini_bolos.webp" width="928" height="1152" loading="lazy" alt="Close-up of hands piping mini cakes, with the M monogram on the jacket behind">
+      <img src="img/h4_p4_atendimento_vitrine.webp" width="928" height="1152" loading="lazy" alt="Staff member in a lilac apron handing an ultraviolet sealed box to a smiling customer at the sweets counter">
+    </div>
+    <div class="par mod rv">
+      <img src="img/h5_p5_pilha_caixas_miraculuz.webp" width="896" height="1200" loading="lazy" alt="Person carrying a tall stack of lilac and ultraviolet sealed boxes that hides their face">
+      <img src="img/h7_p7_amigas_bolo_e_cafe.webp" width="928" height="1152" loading="lazy" alt="Two friends laughing at a marble table in the shop, sharing a slice of cake and coffee in monogrammed cups">
+    </div>
+  </div>
+
+  <section class="texto rv">
+    <div class="wrap">
+      <span class="num">08 — Menu</span>
+      <h2>The 2023 menu.</h2>
+      <p>Six A4 pages: a lilac cover with the logo, and white pages with an ultraviolet rule down the side. Cakes, sweets, savory snacks and party kits are organized by price and quantity, so customers can decide fast.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <figure class="mod full rv"><img src="img/m1_cardapio_mockup.webp" width="2000" height="1116" loading="lazy" alt="Printed Miraculuz menu cover, cakes page and party kits page side by side on a peach tablecloth with macarons, coffee and a slice of cake"></figure>
+    <figure class="mod full rv"><img src="img/12_menu_3x2.webp" width="1264" height="848" loading="lazy" alt="Folded lilac menu on a café table next to a slice of dulce de leche walnut cake and a monogrammed cup"></figure>
+  </div>
+
+  <section class="texto rv">
+    <div class="wrap">
+      <span class="num">09 — To go</span>
+      <h2>The magic leaves the shop.</h2>
+      <p>Cake boxes, slice boxes, brigadeiro and macaron boxes, bag, ribbon and wax seal take the brand out to the street and into people's homes. Slice boxes use the prism colors; larger boxes wear the pattern and close with the seal.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="par mod rv">
+      <img src="img/03_cake_box_set_4x5.webp" width="928" height="1152" loading="lazy" alt="Stack of lilac and ultraviolet cake boxes with the M pattern, seal and peach ribbon on a marble counter">
+      <img src="img/06_brigadeiro_box_4x5.webp" width="928" height="1152" loading="lazy" alt="Open lilac box with twelve gourmet brigadeiros in ultraviolet cups and the seal on the lid">
+    </div>
+    <div class="par mod rv">
+      <img src="img/05_slice_packaging_4x5.webp" width="928" height="1152" loading="lazy" alt="Triangular slice boxes in raspberry, caramel, sky and lime with the white monogram, on peach paper">
+      <img src="img/08_shopping_bag_3x4.webp" width="896" height="1200" loading="lazy" alt="Lilac paper bag with the M pattern and rope handles next to a sealed box, peach background">
+    </div>
+    <div class="par mod rv">
+      <img src="img/h6_p6_saindo_da_loja.webp" width="928" height="1152" loading="lazy" alt="Woman leaving the lilac bakery on a sunny street with a Miraculuz bag and a coffee cup">
+      <img src="img/h8_p8_em_casa_caixa_macarons.webp" width="928" height="1152" loading="lazy" alt="Woman at home by the window, opening a lilac box of colorful macarons">
+    </div>
+    <div class="par mod rv">
+      <img src="img/09_wax_seal_4x5.webp" width="928" height="1152" loading="lazy" alt="Hand pressing a gold M monogram stamp into wax on a lilac envelope">
+      <img src="img/h9_p9_top_down_macarons.webp" width="928" height="1152" loading="lazy" alt="Top view of hands taking colorful macarons from an ultraviolet box with the M pattern inside, on a peach tablecloth">
+    </div>
+  </div>
+
+  <section class="texto rv">
+    <div class="wrap">
+      <span class="num">10 — Social · 2024</span>
+      <h2>The feed tells the story.</h2>
+      <p>In 2024, an editorial template took the new brand to Instagram. Six posts form a single panel in the grid and introduce the bakery and its new identity. Highlight covers use the monogram with an arched title, and the avatar is just the M.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <figure class="mod full rv"><img src="img/p07_grid_redes.webp" width="2000" height="1125" loading="lazy" alt="Grid of six Instagram posts forming one panel with the bakery's story and the new logo"></figure>
+    <figure class="mod full rv"><img src="img/p08_destaques.webp" width="2000" height="1125" loading="lazy" alt="Monogram avatar and nine Instagram highlight covers with arched titles"></figure>
+  </div>
+
+  <div class="wrap">
+    <section class="manifesto mod rv" aria-label="Manifesto">
+      <p><span>A mysterious moment.</span><span>A magic moment.</span><span>Memorable.</span><span>A Miraculuz moment.</span></p>
+      <img src="img/logo_lima.webp" width="1200" height="280" loading="lazy" alt="Miraculuz logo in lime green">
+    </section>
+    <p class="nota">Images with people and spaces are mockups made to present the project; people and places are fictional. The menu and social media pieces are the files delivered to the client, shown in Portuguese.</p>
+  </div>
+
+  <section class="fim">
+    <div class="wrap">
+      <a class="grande" href="mailto:eros.pgomes@gmail.com">Have a brand brief? Let's talk →</a>
+      <div class="navcase">
+        <a href="/work/strawplast/">← Strawplast</a><a href="/work/copagro/">Copagro →</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script>
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on', 'vivo'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -12% 0px' });
+  document.querySelectorAll('.rv, .anim').forEach(el => io.observe(el));
+  const reserva = () => document.querySelectorAll('.rv:not(.on), .anim:not(.vivo)').forEach(el => {
+    const r = el.getBoundingClientRect(); if (r.top < innerHeight * 0.9 && r.bottom > 0) el.classList.add('on', 'vivo');
+  });
+  addEventListener('scroll', reserva, { passive: true }); addEventListener('load', reserva);
+  document.querySelectorAll('.replay').forEach(b => b.addEventListener('click', () => {
+    const p = b.closest('.anim'); p.classList.remove('vivo'); void p.offsetWidth; p.classList.add('vivo');
+  }));
+  // dica de rolagem: some quando a pessoa começa a descer; o clique desce uma tela
+  const rolar = document.querySelector('.rolar');
+  const dica = () => rolar.classList.toggle('some', scrollY > 140);
+  addEventListener('scroll', dica, { passive: true }); dica();
+  rolar.addEventListener('click', e => { e.preventDefault(); scrollBy({ top: innerHeight * .8, behavior: 'smooth' }); });
+</script>
+</body>
+</html>

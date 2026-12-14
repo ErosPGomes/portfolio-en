@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Copagro · Brand redesign for a rice cooperative · Erosnei Pereira Rosa</title>
+<meta name="description" content="Copagro case study (2023): brand redesign for a rice cooperative founded in 1967. A C that wraps around an O: the seed, the member and free membership. Packaging, launch campaign, trade fair and social.">
+<style>@font-face{font-family:"Bricolage Grotesque";src:url("/assets/fonts/bricolage-grotesque-var-latin.woff2") format("woff2");font-weight:200 800;font-stretch:75% 100%;font-display:swap}@font-face{font-family:"Libre Franklin";src:url("/assets/fonts/libre-franklin-var-latin.woff2") format("woff2");font-weight:100 900;font-display:swap}</style>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://portfolio.erosgomes.com.br/work/copagro/">
+<meta property="og:title" content="Copagro · Brand redesign for a rice cooperative · Erosnei Pereira Rosa">
+<meta property="og:description" content="Copagro case study (2023): brand redesign for a rice cooperative founded in 1967. A C that wraps around an O: the seed, the member and free membership. Packaging, launch campaign, trade fair and social.">
+<meta property="og:image" content="https://portfolio.erosgomes.com.br/assets/cases/copagro.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+  :root{
+    --papel:#f4f1ea; --tinta:#2b2622; --grafite:#6b645c; --carimbo:#cf3a2b; --carimbo-texto:#a3281c; --verniz:#dfdace;
+    --f-display:"Bricolage Grotesque","Arial Narrow",sans-serif;
+    --f-body:"Libre Franklin",-apple-system,"Segoe UI",Roboto,sans-serif;
+    --gutter:24px; --sec:clamp(72px,10vw,144px); --ease:cubic-bezier(.22,1,.36,1); --larg:1400px; --gap:clamp(8px,1.2vw,16px);
+    --cp-verde:#028B47; --cp-sol:#FFB445; --cp-campo:#1F3729; --cp-verm:#CE1E2B; --cp-grafite:#565655;
+  }
+  *{box-sizing:border-box;margin:0}
+  body{background:var(--papel);color:var(--tinta);font:300 17px/1.6 var(--f-body)}
+  img{display:block;width:100%;height:auto}
+  a{color:inherit}
+  .wrap{width:min(var(--larg),100% - 2*var(--gutter));margin-inline:auto}
+
+  .topo{position:sticky;top:0;z-index:10;background:color-mix(in oklab,var(--papel) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--verniz)}
+  .topo .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
+  .marca-eros{font:800 15px var(--f-display);letter-spacing:.02em;text-decoration:none}
+  .topo nav{display:flex;gap:28px;font:600 11px var(--f-body);letter-spacing:.14em;text-transform:uppercase}
+  .topo nav a{text-decoration:none;color:var(--grafite)}
+  .cta-topo{font:600 11px var(--f-body);letter-spacing:.12em;text-transform:uppercase;color:var(--carimbo-texto);border:1px solid var(--carimbo);padding:9px 14px;text-decoration:none}
+
+  .abre{padding:clamp(40px,7vw,96px) 0 clamp(32px,5vw,64px)}
+  .folio{display:flex;justify-content:space-between;font:600 11px var(--f-body);letter-spacing:.16em;text-transform:uppercase;color:var(--grafite);margin-bottom:clamp(28px,5vw,56px)}
+  .folio a{text-decoration:none}
+  h1{font:800 clamp(52px,11.4vw,176px)/.86 var(--f-display);letter-spacing:-.02em;text-transform:uppercase;position:relative}
+  .lede{display:grid;grid-template-columns:1fr;gap:32px;margin-top:clamp(28px,4vw,48px)}
+  .lede p{font-size:clamp(18px,1.6vw,22px);max-width:36ch;line-height:1.45}
+  .ficha{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 32px;align-content:start;border-top:1px solid var(--tinta);padding-top:16px}
+  .ficha dt{font:600 10px var(--f-body);letter-spacing:.16em;text-transform:uppercase;color:var(--grafite)}
+  .ficha dd{font:400 15px/1.4 var(--f-body)}
+  @media(min-width:900px){.lede{grid-template-columns:1.1fr 1fr;align-items:end}}
+
+  .mod{margin-top:var(--gap)}
+  .mod.full img{aspect-ratio:16/9;object-fit:cover}
+  .par{display:grid;grid-template-columns:1fr;gap:var(--gap)}
+  .par img{aspect-ratio:4/5;object-fit:cover}
+  @media(min-width:700px){.par{grid-template-columns:1fr 1fr}}
+
+  .texto{padding:var(--sec) 0}
+  .texto .wrap{display:grid;grid-template-columns:1fr;gap:16px 48px}
+  .num{font:600 11px var(--f-body);letter-spacing:.16em;text-transform:uppercase;color:var(--carimbo-texto)}
+  h2{font:800 clamp(32px,4.4vw,60px)/1 var(--f-display);letter-spacing:-.01em;text-transform:uppercase}
+  .texto p{max-width:58ch}
+  .texto p+p{margin-top:1em}
+  @media(min-width:900px){.texto .wrap{grid-template-columns:4fr 7fr}.texto .num{grid-column:1/-1}}
+
+  /* simbolo: da luz ao selo */
+  .conceito{display:grid;grid-template-columns:repeat(2,1fr);gap:0;background:#fff;padding:clamp(32px,5vw,80px) clamp(16px,3vw,48px)}
+  .conceito .ic{position:relative;padding:clamp(12px,1.6vw,24px);text-align:center}
+  .conceito .ic .fig{height:clamp(88px,9vw,132px);display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+  .conceito .ic .fig img{height:100%;width:auto;max-width:100%;object-fit:contain}
+  .conceito h3{font:800 clamp(18px,1.6vw,24px)/1.1 var(--f-display);text-transform:uppercase;color:var(--cp-campo)}
+  .conceito p{font-size:14px;line-height:1.5;max-width:24ch;margin:8px auto 0;color:var(--grafite)}
+  @media(min-width:900px){
+    .conceito{grid-template-columns:repeat(4,1fr);align-items:start}
+    .conceito .ic:not(:last-child)::after{content:"→";position:absolute;right:-.4em;top:clamp(44px,4.5vw,66px);font:300 34px/1 var(--f-body);color:var(--cp-verde);transform:translateY(-50%)}
+  }
+  .js .anim:not(.vivo) .ic{opacity:0;transform:translateY(16px)}
+  .anim .ic{transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:calc(var(--i) * 220ms)}
+
+  /* paleta em mosaico */
+  .paleta{display:grid;grid-template-columns:repeat(2,1fr);gap:0;margin-top:var(--gap)}
+  .cor{position:relative;padding:clamp(16px,2.2vw,32px);min-height:clamp(160px,22vw,340px);display:flex;flex-direction:column;justify-content:space-between;font:400 13px/1.5 var(--f-body)}
+  .cor b{font:600 clamp(15px,1.4vw,20px)/1.2 var(--f-body)}
+  .cor .tipo{font:600 10px var(--f-body);letter-spacing:.16em;text-transform:uppercase;opacity:.75;display:block;margin-top:4px}
+  .cor dl{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;margin-top:24px}
+  .cor dt{opacity:.7}
+  .cor.g{grid-column:span 2}
+  .cor:not(.g) dl{grid-template-columns:1fr;gap:0}
+  .cor:not(.g) dt{margin-top:8px;font-size:11px}
+  .cor dd{white-space:nowrap}
+  @media(min-width:900px){
+    .paleta{grid-template-columns:repeat(8,1fr)}
+    .cor{grid-column:span 1}
+    .cor.g{grid-column:span 4;min-height:clamp(300px,30vw,440px)}
+    .cor.d{grid-column:span 2}
+  }
+  .claro{color:var(--cp-campo)} .escuro{color:#fff}
+
+  .replay{position:absolute;right:16px;bottom:14px;font:600 11px var(--f-body);letter-spacing:.14em;text-transform:uppercase;background:none;border:0;cursor:pointer;color:inherit;opacity:.8;padding:8px}
+  .replay:hover{opacity:1}
+
+  .nota{font:400 12px/1.6 var(--f-body);color:var(--grafite);max-width:70ch;padding:32px 0 0}
+  .fim{padding:var(--sec) 0;border-top:1px solid var(--verniz);margin-top:var(--sec)}
+  .fim .wrap{display:grid;gap:32px}
+  .fim a.grande{font:800 clamp(28px,4vw,52px)/1 var(--f-display);text-transform:uppercase;text-decoration:none;color:var(--carimbo-texto)}
+  .navcase{display:flex;justify-content:space-between;gap:16px;font:600 11px var(--f-body);letter-spacing:.14em;text-transform:uppercase}
+  .navcase a{text-decoration:none}
+
+  @media (prefers-reduced-motion:no-preference){
+    .js .rv{opacity:0;transform:translateY(24px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+    .js .rv.on{opacity:1;transform:none}
+  }
+  @media (prefers-reduced-motion:reduce){.js .anim:not(.vivo) .ic{opacity:1;transform:none}}
+  :focus-visible{outline:2px solid var(--carimbo);outline-offset:3px}
+  @media(max-width:700px){.topo nav{display:none}}
+
+  /* dica de rolagem: mostra que o projeto continua abaixo */
+  .rolar{position:fixed;left:50%;bottom:clamp(16px,3vh,28px);z-index:20;transform:translateX(-50%);display:flex;align-items:center;gap:10px;padding:10px 16px 10px 18px;border-radius:999px;background:var(--tinta);color:var(--papel);font:600 11px var(--f-body);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;white-space:nowrap;box-shadow:0 8px 24px rgba(0,0,0,.18);transition:opacity .5s var(--ease),transform .5s var(--ease)}
+  .rolar svg{width:14px;height:14px;flex:none}
+  .rolar.some{opacity:0;transform:translate(-50%,16px);pointer-events:none}
+  @media (prefers-reduced-motion:no-preference){
+    .rolar svg{animation:pula 1.6s var(--ease) infinite}
+  }
+  @keyframes pula{0%,100%{transform:translateY(-2px)}50%{transform:translateY(4px)}}
+
+  /* Copagro */
+  h1{display:flex;align-items:center;gap:.12em;flex-wrap:wrap}
+  h1 .simb{width:.78em;flex:none}
+  h1 .simb svg{display:block;width:100%;height:auto;overflow:visible}
+  .simb .c,.simb .o{transform-box:fill-box;transform-origin:center}
+  @media (prefers-reduced-motion:no-preference){
+    .simb .o{animation:semente 1.1s var(--ease) .15s both}
+    .simb .c{animation:abraco 1.5s var(--ease) .55s both}
+  }
+  @keyframes semente{from{transform:scale(0)}to{transform:scale(1)}}
+  @keyframes abraco{from{transform:rotate(-150deg) scale(.6);opacity:0}to{transform:none;opacity:1}}
+  .mod.livre img{aspect-ratio:auto}
+  .par.larga img{aspect-ratio:16/9}
+  /* mosaico: uma retrato grande + duas paisagens empilhadas */
+  .mosaico{display:grid;gap:var(--gap)}
+  .mosaico figure{margin:0;position:relative}
+  .mosaico img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+  .mosaico .alto img{aspect-ratio:4/5}
+  @media(min-width:700px){.mosaico{grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr}.mosaico .alto{grid-row:1/3}
+    .mosaico figure:not(.alto) img{position:absolute;inset:0;height:100%;aspect-ratio:auto}}
+  /* duo: retrato 4:5 + vídeo 16:9 na mesma altura */
+  .duo{display:grid;gap:var(--gap)}
+  .duo img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+  .duo video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:var(--cp-campo)}
+  @media(min-width:700px){.duo{grid-template-columns:.8fr 1.778fr;align-items:start}}
+  .conceito .fig .letras{font:800 clamp(56px,6vw,96px)/1 var(--f-display);color:var(--cp-grafite);letter-spacing:-.02em}
+  .conceito .fig .letras i{font-style:normal;font-weight:300;padding:0 .12em}
+  .numeros{display:grid;grid-template-columns:repeat(2,1fr);gap:0;background:var(--cp-campo);color:#fff;margin-top:var(--gap)}
+  .numeros div{padding:clamp(20px,3vw,48px)}
+  .numeros b{display:block;font:800 clamp(40px,5.2vw,88px)/.9 var(--f-display);color:var(--cp-sol);letter-spacing:-.02em;white-space:nowrap}
+  .numeros span{display:block;margin-top:10px;font:400 14px/1.4 var(--f-body);max-width:22ch;opacity:.9}
+  @media(min-width:900px){.numeros{grid-template-columns:repeat(4,1fr)}}
+  .tracos{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;padding:0;list-style:none}
+  .tracos li{border:1px solid var(--tinta);border-radius:999px;padding:8px 16px;font:600 12px var(--f-body);letter-spacing:.08em;text-transform:uppercase}
+  .fecho{background:var(--cp-verde);color:#fff;padding:clamp(56px,9vw,140px) clamp(20px,5vw,80px);display:grid;gap:clamp(24px,4vw,56px)}
+  .fecho p{font:800 clamp(30px,5.2vw,84px)/1 var(--f-display);text-transform:uppercase;letter-spacing:-.01em}
+  .fecho p span{display:block}
+  .fecho p span:last-child{color:var(--cp-sol)}
+  .credito{font:400 11px/1.6 var(--f-body);color:var(--grafite);padding-top:10px}
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <div class="wrap">
+    <a class="marca-eros" href="/">EROSNEI PEREIRA ROSA.</a>
+    <nav aria-label="Main"><a href="/#work">Case studies</a><a href="/#other">Other work</a><a href="/#about">About</a></nav>
+    <a class="cta-topo" href="mailto:eros.pgomes@gmail.com">Get in touch →</a>
+  </div>
+</header>
+
+<main>
+  <a class="rolar" href="#continua" aria-label="Scroll to see the project">Scroll to see the project<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  <section class="abre">
+    <div class="wrap">
+      <div class="folio"><a href="/#work">← Case studies</a><span>Case 04 / 05</span></div>
+      <h1>Copagro<span class="simb" aria-hidden="true"><svg viewBox="0 0 575.01089 583.88986" xmlns="http://www.w3.org/2000/svg"><g class="c"><path transform="matrix(1,0,0,-1,425.64366,186.38605)" d="M0 0C0-.016 .016-.032 .032-.049 1.569-2.298 3.22-4.482 4.951-6.601 4.983-6.618 4.983-6.634 4.983-6.65 24.286-30.305 53.637-45.417 86.547-45.417 103.099-45.417 118.745-41.599 132.676-34.787L132.666-34.79C101.439 82.985-5.886 169.785-133.485 169.785-285.544 169.785-408.812 46.517-408.812-105.542-408.812-257.601-285.544-380.869-133.485-380.869-7.03-380.869 99.514-295.618 131.808-179.454L131.802-179.452C117.402-172.058 101.076-167.867 83.764-167.867 54.009-167.867 27.118-180.245 7.993-200.114 7.993-200.114 7.993-200.13 7.977-200.13 2.702-205.599-1.99-211.651-5.954-218.171-5.954-218.187-5.97-218.203-5.987-218.22L-5.976-218.229C-37.154-253.481-82.724-275.707-133.485-275.707-227.465-275.707-303.65-199.522-303.65-105.542-303.65-11.563-227.465 64.623-133.485 64.623-79.355 64.623-31.128 39.348 .039-.044" fill="#ffb445"/></g><g class="o"><path transform="matrix(1,0,0,-1,186.98868,291.92817)" d="M0 0C0 58.084 47.086 105.17 105.17 105.17 163.254 105.17 210.34 58.084 210.34 0 210.34-58.084 163.254-105.17 105.17-105.17 47.086-105.17 0-58.084 0 0" fill="#028c48"/></g></svg></span></h1>
+      <div class="lede">
+        <p>Brand redesign for a rice cooperative founded in 1967. A C that wraps around an O: the seed and its core, the member inside the cooperative, in the green and yellow of sun and field.</p>
+        <dl class="ficha">
+          <div><dt>Client</dt><dd>Copagro, an agricultural cooperative</dd></div>
+          <div><dt>Sector</dt><dd>Agribusiness · food</dd></div>
+          <div><dt>Deliverables</dt><dd>Strategy, logo, packaging, launch campaign, trade fair, social media, print</dd></div>
+          <div><dt>Year</dt><dd>2023</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap" id="continua">
+    <figure class="mod full rv"><img src="img/p01_capa.webp" width="2000" height="1125" fetchpriority="high" alt="Copagro logo in white and yellow on green, with the descriptor Cooperativa Agropecuária de Tubarão"></figure>
+    <figure class="mod full rv"><img src="img/01_silos.webp" width="2000" height="1116" loading="lazy" alt="The cooperative's metal silos and green warehouse at dusk, with the yellow and green symbol painted on the central silo and flooded rice fields in front"></figure>
+  </div>
+
+  <section class="texto rv">
+    <div class="wrap">
+      <span class="num">01 — The brief</span>
+      <h2>Over half a century in the field. A brand that fell behind.</h2>
+      <div>
+        <p>Copagro was founded in 1967 in southern Brazil. It brings together about 190 members, processes rice, stores grain and puts its products on supermarket shelves across the region. Its visual identity, though, no longer showed the cooperative's size or where it was headed.</p>
+        <p>The brief was to update the brand without losing its essence and tradition: build trust with members, customers, suppliers and staff, and work on everything, from stationery to rice sacks, from the building to the truck.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section class="numeros rv" aria-label="Copagro in numbers">
+      <div><b>1967</b><span>Year the cooperative was founded</span></div>
+      <div><b>190</b><span>Members</span></div>
+      <div><b>72,000</b><span>Tonnes of grain storage capacity</span></div>
+      <div><b>3,900</b><span>Tonnes of rice processed per month</span></div>
+    </section>
+  </div>
+
+  <section class="texto rv">
+    <div class="wrap">
+      <span class="num">02 — Strategy</span>
+      <h2>The caregiver.</h2>
+      <div>
+        <p>The main archetype is the Caregiver: someone who exists to look after others. That's what a cooperative does when it shields farmers from instability and shares the results.</p>
+        <p>The personality balances two sides: the tradition of decades in the field and the technical edge needed to compete on the shelf.</p>
+        <ul class="tracos" aria-label="Brand personality"><li>Conservative</li><li>Modern</li><li>Understated</li><li>Elegant</li><li>Professional</li><li>Technical</li><li>Creative</li><li>Formal</li><li>Respectful</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="texto rv">
+    <div class="wrap">
+      <span class="num">03 — Symbol</span>
+      <h2>The C that hugs the O.</h2>
+      <div>
+        <p>The first two letters of the name form the symbol. The circle is the seed and its core, where all rice begins. The C around it is the cooperative: it embraces the member, who sits inside a network of protection and cooperation.</p>
+        <p>The opening in the C is there for a reason. It stands for voluntary, open membership, the first principle of cooperatives: anyone can join, anyone can leave.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section class="conceito mod anim" aria-label="From name to symbol">
+      <div class="ic" style="--i:0"><div class="fig"><span class="letras">C<i>+</i>o</span></div><h3>Name</h3><p>The first two letters of Copagro.</p></div>
+      <div class="ic" style="--i:1"><div class="fig"><img src="img/simbolo_cinza.webp" width="1182" height="1201" alt=""></div><h3>Seed</h3><p>The core at the center, protected by the husk.</p></div>
+      <div class="ic" style="--i:2"><div class="fig"><img src="img/simbolo.webp" width="1182" height="1200" alt=""></div><h3>Embrace</h3><p>The cooperative around the member. The opening is free membership.</p></div>
+      <div class="ic" style="--i:3"><div class="fig"><img src="img/logo.webp" width="1048" height="809" alt=""></div><h3>Signature</h3><p>The symbol fits into the name and gets its descriptor.</p></div>
+    </section>
+    <figure class="mod full rv"><img src="img/p04_construcao.webp" width="2000" height="1125" loading="lazy" alt="Construction grid of concentric circles next to the final symbol in yellow and green"></figure>
+    <div class="par  mod rv">
+      <img src="img/06_uniforme-campo.webp" width="1856" height="2304" loading="lazy" alt="Agronomist seen from behind walking into a rice field in a green shirt with a large Copagro symbol on the back, straw hat and tablet in hand">
+      <img src="img/03_totem.webp" width="1856" height="2304" loading="lazy" alt="Green monument sign with a yellow band at the headquarters entrance, white Copagro logo and illuminated symbol at nightfall">
+    </div>
+  </div>
+
+  <section class="texto rv">
+    <div class="wrap">
+      <span class="num">04 — Color</span>
+      <h2>Sun and field.</h2>
+      <div>
+        <p>Green and yellow come from what makes a crop grow: sunlight on the plant, photosynthesis. Green carries the brand; yellow lights up the symbol. A darker green, like a field in late afternoon, works as background, and red appears only on the white rice line.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="paleta rv" role="list" aria-label="Copagro color palette">
+      <div role="listitem" class="cor g escuro" style="background:var(--cp-verde)"><div><b>Copagro green</b><span class="tipo">Main</span></div><dl><dt>Pantone</dt><dd>7731 C</dd><dt>RGB</dt><dd>2 · 139 · 71</dd><dt>HEX</dt><dd>#028B47</dd></dl></div>
+      <div role="listitem" class="cor g claro" style="background:var(--cp-sol)"><div><b>Sun yellow</b><span class="tipo">Main</span></div><dl><dt>Pantone</dt><dd>143 C</dd><dt>RGB</dt><dd>255 · 180 · 69</dd><dt>HEX</dt><dd>#FFB445</dd></dl></div>
+      <div role="listitem" class="cor d escuro" style="background:var(--cp-campo)"><div><b>Field green</b><span class="tipo">Support</span></div><dl><dt>RGB</dt><dd>31 · 55 · 41</dd><dt>HEX</dt><dd>#1F3729</dd></dl></div>
+      <div role="listitem" class="cor d escuro" style="background:var(--cp-verm)"><div><b>Red</b><span class="tipo">White rice line</span></div><dl><dt>Pantone</dt><dd>186 C</dd><dt>HEX</dt><dd>#CE1E2B</dd></dl></div>
+      <div role="listitem" class="cor d escuro" style="background:var(--cp-grafite)"><div><b>Graphite</b><span class="tipo">Single color</span></div><dl><dt>RGB</dt><dd>86 · 86 · 85</dd><dt>HEX</dt><dd>#565655</dd></dl></div>
+      <div role="listitem" class="cor d claro" style="background:#fff"><div><b>White</b><span class="tipo">Background</span></div><dl><dt>HEX</dt><dd>#FFFFFF</dd></dl></div>
+    </div>
+  </div>
+
+  <section class="texto rv">
+    <div class="wrap">
+      <span class="num">05 — Logo versions</span>
+      <h2>One brand, twelve versions.</h2>
+      <div>
+        <p>The corporate logo carries the descriptor “Cooperativa Agropecuária de Tubarão”. It comes in horizontal and vertical versions, each in six situations: primary, on green, on yellow, positive, negative and single color. Repeated in a fine line, the symbol becomes the pattern that lines card backs, envelopes and backgrounds.</p>
+      </div>
+    </div>
+  </section>
+  <div class="wrap">
+    <figure class="mod full rv"><img src="img/p02_assinaturas_horizontais.webp" width="2000" height="1125" loading="lazy" alt="Six versions of the horizontal Copagro logo: primary, on green, on yellow, positive, negative and single color"></figure>
+    <figure class="mod full rv"><img src="img/p03_assinaturas_verticais.webp" width="2000" height="1125" loading="lazy" alt="Six versions of the vertical Copagro logo on the same backgrounds"></figure>
+    <figure class="mod full rv"><img src="img/p05_padrao.webp" width="2000" height="1125" loading="lazy" alt="Copagro symbol pattern in a fine yellow line on green"></figure>
+    <div class="par  mod rv">
+      <img src="img/08_papelaria.webp" width="1856" height="2304" loading="lazy" alt="Copagro stationery flat lay: letterhead, pattern-lined envelopes, business cards, a green folder with a giant C, seed envelopes and stickers, with grains and a rice stalk">
+      <img src="img/07_uniformes.webp" width="1856" height="2304" loading="lazy" alt="Green polo with the embroidered logo, yellow reflective vest with the symbol, cap, gloves and badge on a green lanyard">
+    </div>
+  </div>
+
+  <section class="texto rv">
+    <div class="wrap">
+      <span class="num">06 — Packaging</span>
+      <h2>One color for each rice.</h2>
+      <div>
+        <p>Copagro's rice range got a system that's easy to read on the shelf: red for white rice, yellow for parboiled, green for brown, in 1 kg and 5 kg bags. The new logo sits at the top, the symbol pattern textures the background, and a curved band taken from the C opens the window that shows the grain.</p>
+        <p>The chef shark, a mascot customers already knew from the old packs, was kept and worked into the new design.</p>
+      </div>
+    </div>
+  </section>
+  <div class="wrap">
+    <figure class="mod full rv"><img src="img/p07_embalagens.webp" width="2000" height="1125" loading="lazy" alt="Five Copagro rice bags side by side: white rice 1 and 5 kg in red, parboiled 5 and 1 kg in yellow and brown rice 1 kg in green"></figure>
+    <figure class="mod livre rv"><img src="img/planificacao_5kg.webp" width="2000" height="1572" loading="lazy" alt="Technical dieline of the Copagro 5 kg white rice bag, with dimensions and Pantone colors"></figure>
+    <div class="mosaico mod rv">
+      <figure class="alto"><img src="img/12_kit.webp" width="1856" height="2304" loading="lazy" alt="Member welcome kit on a wooden table: green box with the symbol, cap, bottle, notebook, pen and Copagro card"></figure>
+      <figure><img src="img/04_gondola.webp" width="2000" height="1116" loading="lazy" alt="Supermarket shelf stocked with Copagro rice in blocks of red, yellow and green"></figure>
+      <figure><img src="img/05_pallet.webp" width="1856" height="2304" loading="lazy" alt="Shrink-wrapped pallets of Copagro rice in the warehouse, a forklift behind and a ray of sun through the window"></figure>
+    </div>
+  </div>
+
+  <section class="texto rv">
+    <div class="wrap">
+      <span class="num">07 — Launch</span>
+      <h2>Tradition, with a new brand.</h2>
+      <div>
+        <p>The launch campaign introduced the change without breaking with the past: “Copagro's tradition, now with a modern brand, as the market asks.” Stories, shelf strips and billboards told shoppers that the rice they know had a new look, not a new taste.</p>
+      </div>
+    </div>
+  </section>
+  <div class="wrap">
+    <figure class="mod full rv"><img src="img/p09_stories.webp" width="2000" height="1125" loading="lazy" alt="Three stories: the new Copagro brand launch, the new packaging campaign and a tribute to the home city's anniversary"></figure>
+    <figure class="mod livre rv"><img src="img/testeira.webp" width="2000" height="267" loading="lazy" alt="Shelf strip: the fluffy, tasty rice you know has a new face and the same flavor"></figure>
+    <figure class="mod full rv"><img src="img/outdoor_arroz.webp" width="2000" height="1125" loading="lazy" alt="Billboard with a steaming plate of rice and the line “Because your family deserves the best”, signed by Copagro"></figure>
+    <figure class="mod livre rv"><img src="img/outdoor_9x3.webp" width="2000" height="667" loading="lazy" alt="9 × 3 m billboard welcoming visitors to Copagro's home city"></figure>
+  </div>
+
+  <section class="texto rv">
+    <div class="wrap">
+      <span class="num">08 — In the field and on the road</span>
+      <h2>Where the brand works.</h2>
+      <div>
+        <p>At the agricultural fair, Copagro welcomed farmers with a banner system in green, yellow and white: “You who build Brazil, welcome.” The same design carries over to the fleet, the headquarters and the flag, with the symbol at large scale so it reads from a distance.</p>
+      </div>
+    </div>
+  </section>
+  <div class="wrap">
+    <figure class="mod livre rv"><img src="img/p11_feira_horizontais.webp" width="2000" height="760" loading="lazy" alt="Horizontal fair banners: logo over crops in green and yellow, and “Welcome to the Copagro space” banners"></figure>
+    <figure class="mod full rv"><img src="img/p12_feira_verticais.webp" width="2000" height="1125" loading="lazy" alt="Vertical fair banners and a product banner with the rice bags"></figure>
+    <figure class="mod full rv"><img src="img/09_stand.webp" width="2000" height="1116" loading="lazy" alt="Copagro booth at an agricultural fair: green and white structure, yellow counter, lit logo and a wall with a giant symbol"></figure>
+    <figure class="mod full rv"><img src="img/11_bandeira.webp" width="2000" height="1342" loading="lazy" alt="Green Copagro flag waving in front of the office building"></figure>
+    <div class="duo mod rv">
+      <img src="img/10_picape.webp" width="1856" height="2304" loading="lazy" alt="White pickup with the Copagro logo and a green and yellow diagonal stripe on the door, parked by a rice field in morning fog">
+      <video src="img/caminhao.mp4" poster="img/caminhao_poster.webp" width="1280" height="720" autoplay muted loop playsinline preload="metadata" aria-label="Green Copagro box truck with a giant yellow symbol on the body, driving between flooded rice fields"></video>
+    </div>
+  </div>
+
+  <section class="texto rv">
+    <div class="wrap">
+      <span class="num">09 — Giveaways</span>
+      <h2>The symbol is enough.</h2>
+      <div>
+        <p>On giveaways the symbol appears alone and large: on a cap, a button, flip-flops or a bottle, the C with the O inside is enough to say Copagro.</p>
+      </div>
+    </div>
+  </section>
+  <div class="wrap">
+    <div class="par larga mod rv">
+      <img src="img/brinde_bone.webp" width="2000" height="1125" loading="lazy" alt="Green trucker cap with the Copagro symbol on yellow">
+      <img src="img/brinde_botton.webp" width="2000" height="1125" loading="lazy" alt="White buttons with the Copagro symbol on yellow">
+    </div>
+    <div class="par larga mod rv">
+      <img src="img/brinde_chinelo.webp" width="2000" height="1125" loading="lazy" alt="White flip-flops with yellow and green straps and the Copagro logo on green">
+      <img src="img/brinde_garrafa.webp" width="2000" height="1125" loading="lazy" alt="White squeeze bottles with the Copagro symbol">
+    </div>
+  </div>
+
+  <div class="wrap">
+    <section class="fecho mod rv" aria-label="Closing">
+      <p><span>The seed,</span><span>the member,</span><span>the embrace.</span></p>
+    </section>
+    <p class="nota">Application images of silos, vehicles, uniforms, stationery, booth, shelf and kit are mockups made to present the project. Packaging, stories, shelf strip, banners and billboards are the files delivered to the client, shown in Portuguese.</p>
+    <p class="credito">Project developed for Malazano in partnership with Eficaz Assessoria.</p>
+  </div>
+
+  <section class="fim">
+    <div class="wrap">
+      <a class="grande" href="mailto:eros.pgomes@gmail.com">Have a brand brief? Let's talk →</a>
+      <div class="navcase">
+        <a href="/work/miraculuz/">← Miraculuz</a><a href="/work/happy-kids/">Happy Kids →</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script>
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on', 'vivo'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -12% 0px' });
+  document.querySelectorAll('.rv, .anim').forEach(el => io.observe(el));
+  const reserva = () => document.querySelectorAll('.rv:not(.on), .anim:not(.vivo)').forEach(el => {
+    const r = el.getBoundingClientRect(); if (r.top < innerHeight * 0.9 && r.bottom > 0) el.classList.add('on', 'vivo');
+  });
+  addEventListener('scroll', reserva, { passive: true }); addEventListener('load', reserva);
+  document.querySelectorAll('.replay').forEach(b => b.addEventListener('click', () => {
+    const p = b.closest('.anim'); p.classList.remove('vivo'); void p.offsetWidth; p.classList.add('vivo');
+  }));
+  // dica de rolagem: some quando a pessoa começa a descer; o clique desce uma tela
+  const rolar = document.querySelector('.rolar');
+  const dica = () => rolar.classList.toggle('some', scrollY > 140);
+  addEventListener('scroll', dica, { passive: true }); dica();
+  rolar.addEventListener('click', e => { e.preventDefault(); scrollBy({ top: innerHeight * .8, behavior: 'smooth' }); });
+</script>
+</body>
+</html>
