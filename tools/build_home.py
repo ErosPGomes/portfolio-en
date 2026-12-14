@@ -167,6 +167,8 @@ def page():
   <div class="sec-head"><div><span class="eyebrow red">Selected case studies</span><h2>Five briefs,<br>five systems</h2></div><p>Product brands first: packaging, retail and launch work for three consumer brands, then two full identity systems. Each case shows the brief, the layout and type decisions, and the final pieces across formats.</p></div>
   {cases}
   {matrix()}
+  <div class="sub" id="reel" style="margin-top:clamp(40px,5vw,72px)"><h3>Showreel · Brand &amp; web</h3><span class="eyebrow">68 s · sound on</span></div>
+  <div class="g12 reel-row rv"><video class="reel" controls playsinline preload="none" poster="assets/reel/brand-web-poster.jpg" width="1280" height="720"><source src="assets/reel/brand-web-720.mp4" type="video/mp4"></video><p>The five cases above plus ten more identities, then the websites and landing pages I designed and built. Edited in Remotion.</p></div>
 </div></section>
 
 <section class="sec" id="other"><div class="wrap">
@@ -174,7 +176,7 @@ def page():
   <div class="sub"><h3>Product imagery, retail ads and social</h3><span class="eyebrow">2025–2026</span></div>
   <div class="others">{cards}</div>
   {hidden}
-  <div class="sub" id="reel"><h3>Showreel</h3><span class="eyebrow">56 s · sound on</span></div>
+  <div class="sub" id="reel-social"><h3>Showreel · Social &amp; motion</h3><span class="eyebrow">56 s · sound on</span></div>
   <div class="g12 reel-row rv"><video class="reel" controls playsinline preload="none" poster="assets/reel/poster.jpg" width="1280" height="720"><source src="assets/reel/showreel-720.mp4" type="video/mp4"></video><p>Motion and short-form video from the campaign work above: kinetic type, product reels and edits built in After Effects, Premiere and Remotion.</p></div>
 </div></section>
 
