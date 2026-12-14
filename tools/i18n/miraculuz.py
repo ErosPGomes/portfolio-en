@@ -1,9 +1,9 @@
-TITLE = "Miraculuz · Naming and identity for a bakery · Erosnei Pereira Rosa"
+TITLE = "Miraculuz · Naming, identity and packaging for a bakery brand · Erosnei Pereira Rosa"
 DESC = "Miraculuz by Elaine Luz case study (2023–2024): naming, strategy and visual identity for a bakery. A miracle, a light, and a star as the dot on the i. Menu, packaging system and social templates."
 
 T = {
     "Naming, estratégia e identidade visual para a confeitaria de Elaine Luz. Um milagre, uma luz e uma estrela no pingo do “i”, que se abre num prisma de cores tão variado quanto as receitas da casa.":
-        "Naming, strategy and visual identity for Elaine Luz's bakery. A miracle, a light, and a star as the dot on the “i”, which opens into a prism of colors as varied as the recipes in the shop.",
+        "Naming, identity and packaging for Elaine Luz's bakery brand. A miracle, a light, and a star as the dot on the “i”, which opens into a prism of colors that runs across boxes, bags, stickers, the menu and the Instagram feed.",
     "Elaine Luz — Confeitaria": "Elaine Luz, bakery and confectionery",
     "Piraquara, PR": "Food · bakery",
     "Naming, estratégia, marca, manual, cardápio, padrão para redes": "Naming, strategy, logo, brand guide, menu, packaging, social templates",

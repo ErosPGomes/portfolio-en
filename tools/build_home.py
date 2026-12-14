@@ -8,26 +8,26 @@ LINKEDIN = "https://www.linkedin.com/in/eros-pereira-rosa/"
 CV = "assets/Erosnei_Pereira_Rosa_Resume.pdf"
 
 CASES = [
+  dict(slug="strawplast", name="Strawplast", disc="Product packaging · Retail · Launch", year="2023",
+       brief="Heavy-duty black cutlery for barbecues sat on the same shelf as cheap, clear party disposables. The pack had to prove strength before anyone touched it.",
+       idea="Dress it like steakhouse gear: a crest-style seal, charred wood and bronze, and a clear window where the black cutlery shows its thickness.",
+       formats=["Seal", "Packaging family", "Die lines", "Shipping boxes that become displays", "Sales folder", "Key visual", "Social launch"],
+       thumbs=[("p04_faca_kitbox", "Die line"), ("g11", "Retail display"), ("p07_folder_spread", "Sales folder"), ("g08", "Product family")]),
+  dict(slug="miraculuz", name="Miraculuz", disc="Product brand · Packaging · Social", year="2023–24",
+       brief="A seven-year-old bakery had outgrown its look. It needed a name that told the founder's story and a brand that stood out from a market of browns and pastels.",
+       idea="Miraculum (Latin for miracle) + Luz, the founder's last name and the word for light. A star dots the i, and the palette comes from light through a prism.",
+       formats=["Naming", "Logo, monogram and seal", "Brand guide", "A4 menu", "Boxes, bags and stickers", "Uniforms", "Shop concept", "Instagram grid"],
+       thumbs=[("m1_cardapio_mockup", "Menu"), ("03_cake_box_set_4x5", "Packaging"), ("p07_grid_redes", "Social grid"), ("p03_padrao", "Pattern")]),
+  dict(slug="copagro", name="Copagro", disc="Consumer packaging · Shelf · Campaign", year="2023",
+       brief="A rice cooperative founded in 1967 needed to look current on the shelf without losing the trust of its 190 members and its long-time customers.",
+       idea="The C wraps around the O: the cooperative around its member, the husk around the seed. The gap in the C stands for free membership.",
+       formats=["12 logo versions", "Pattern", "Rice packaging", "Shelf strips", "Billboards", "Trade-fair booth", "Fleet", "Stationery", "Giveaways"],
+       thumbs=[("p07_embalagens", "Packaging"), ("outdoor_arroz", "Billboard"), ("09_stand", "Trade fair"), ("08_papelaria", "Stationery")]),
   dict(slug="mochon", name="Mochon", disc="Research · Naming · Identity · Rollout", year="2024",
        brief="A glass engineering company was read as a regular glazier. In a survey, 42 people looked at its old logo and not one said glass. Several said pest control.",
        idea="Drop “Resolve” from the name and sell thinking before glass. The symbol is one line that draws a tilted pane and the letters M and N.",
        formats=["Survey", "Naming", "Positioning", "Logo", "41-page brand guide", "Stationery", "Uniforms", "Fleet wraps", "Trade-show booth", "Manifesto film"],
        thumbs=[("g03", "Stationery"), ("r_gol_foto", "Fleet"), ("g05", "Booth"), ("r_man01_capa", "Brand guide")]),
-  dict(slug="strawplast", name="Strawplast", disc="Packaging system · Retail · Launch", year="2023",
-       brief="Heavy-duty black cutlery for barbecues sat on the same shelf as cheap, clear party disposables. The pack had to prove strength before anyone touched it.",
-       idea="Dress it like steakhouse gear: a crest-style seal, charred wood and bronze, and a clear window where the black cutlery shows its thickness.",
-       formats=["Seal", "Packaging family", "Die lines", "Shipping boxes that become displays", "Sales folder", "Key visual", "Social launch"],
-       thumbs=[("p04_faca_kitbox", "Die line"), ("g11", "Retail display"), ("p07_folder_spread", "Sales folder"), ("g08", "Product family")]),
-  dict(slug="miraculuz", name="Miraculuz", disc="Naming · Identity · Print · Packaging", year="2023–24",
-       brief="A seven-year-old bakery had outgrown its look. It needed a name that told the founder's story and a brand that stood out from a market of browns and pastels.",
-       idea="Miraculum (Latin for miracle) + Luz, the founder's last name and the word for light. A star dots the i, and the palette comes from light through a prism.",
-       formats=["Naming", "Logo, monogram and seal", "Brand guide", "A4 menu", "Boxes, bags and stickers", "Uniforms", "Shop concept", "Instagram grid"],
-       thumbs=[("m1_cardapio_mockup", "Menu"), ("03_cake_box_set_4x5", "Packaging"), ("p07_grid_redes", "Social grid"), ("p03_padrao", "Pattern")]),
-  dict(slug="copagro", name="Copagro", disc="Brand redesign · Packaging · Campaign", year="2023",
-       brief="A rice cooperative founded in 1967 needed to look current on the shelf without losing the trust of its 190 members and its long-time customers.",
-       idea="The C wraps around the O: the cooperative around its member, the husk around the seed. The gap in the C stands for free membership.",
-       formats=["12 logo versions", "Pattern", "Rice packaging", "Shelf strips", "Billboards", "Trade-fair booth", "Fleet", "Stationery", "Giveaways"],
-       thumbs=[("p07_embalagens", "Packaging"), ("outdoor_arroz", "Billboard"), ("09_stand", "Trade fair"), ("08_papelaria", "Stationery")]),
   dict(slug="happy-kids", name="Happy Kids", disc="Visual identity · Environment", year="2021",
        brief="An early-learning school needed one brand for two audiences: reassuring for the parents who choose it, playful enough to belong to the kids.",
        idea="A dolphin, the local animal, jumps out of a circle at sunrise. A kit of geometric pieces builds patterns the way kids build with blocks.",
@@ -46,9 +46,9 @@ MATRIX = {
 }
 
 SOCIAL = [  # (chave do manifesto, título por setor, formatos)
+  ("ai", "Product photo to finished ad", "Phone photo → cut-out → scene → ad"),
+  ("torkair", "Power tools retailer", "Weekly product promos · Reels"),
   ("nursing", "Career program for nurses", "Webinar ads · Carousels · Reels"),
-  ("ai", "AI-assisted image workflow", "Store photo → scene → ad"),
-  ("torkair", "Power tools retailer", "Weekly promo system · Reels"),
   ("aesthetics", "Aesthetics clinic", "Premium treatment ads"),
   ("pediatric", "Pediatric therapy center", "Ads · Carousels"),
   ("legal", "Business debt lawyer", "Ads · Carousel series · Reels"),
@@ -120,22 +120,22 @@ def page():
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Erosnei Pereira Rosa · Senior Graphic Designer · Brand, packaging, print</title>
-<meta name="description" content="Portfolio of Erosnei Pereira Rosa, senior graphic designer: brand identity, packaging, editorial and print, signage and campaigns. Five case studies from brief to every format. Remote, GMT-3.">
+<title>Erosnei Pereira Rosa · Graphic Designer for product brands &amp; e-commerce</title>
+<meta name="description" content="Portfolio of Erosnei Pereira Rosa, graphic designer for product brands and e-commerce: packaging, brand identity, retail and point-of-sale, product imagery, ads and social. Five case studies from brief to every format. Remote, GMT-3.">
 <link rel="canonical" href="https://portfolio.erosgomes.com.br/">
-<meta property="og:title" content="Erosnei Pereira Rosa · Senior Graphic Designer">
-<meta property="og:description" content="Brand identity, packaging, print and campaigns. Five case studies, from the brief to every format.">
+<meta property="og:title" content="Erosnei Pereira Rosa · Graphic Designer for product brands &amp; e-commerce">
+<meta property="og:description" content="Packaging, brand identity, retail and campaigns for product brands. Five case studies, from the brief to every format.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://portfolio.erosgomes.com.br/">
-<meta property="og:image" content="https://portfolio.erosgomes.com.br/assets/cases/mochon-og.jpg">
+<meta property="og:image" content="https://portfolio.erosgomes.com.br/assets/cases/strawplast-og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-48.png" sizes="48x48">
 <link rel="apple-touch-icon" href="favicon-180.png">
 <link rel="preload" href="assets/fonts/bricolage-grotesque-var-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="home.css?v=4">
+<link rel="stylesheet" href="home.css?v=5">
 <script>document.documentElement.classList.add('js')</script>
-<script type="application/ld+json">{{"@context":"https://schema.org","@type":"Person","name":"Erosnei Pereira Rosa","alternateName":"Eros","jobTitle":"Senior Graphic Designer","url":"https://portfolio.erosgomes.com.br/","email":"mailto:{EMAIL}","sameAs":["{LINKEDIN}"],"knowsAbout":["Brand identity","Packaging design","Editorial design","Typography","Print production","Signage","Campaign design"]}}</script>
+<script type="application/ld+json">{{"@context":"https://schema.org","@type":"Person","name":"Erosnei Pereira Rosa","alternateName":"Eros","jobTitle":"Graphic Designer, product brands and e-commerce","url":"https://portfolio.erosgomes.com.br/","email":"mailto:{EMAIL}","sameAs":["{LINKEDIN}"],"knowsAbout":["Brand identity","Packaging design","Editorial design","Typography","Print production","Signage","Campaign design"]}}</script>
 </head>
 <body>
 <a class="skip" href="#work">Skip to case studies</a>
@@ -149,10 +149,10 @@ def page():
 
 <main id="top">
 <section class="hero"><div class="wrap">
-  <div class="folio eyebrow"><span>Portfolio · 2026</span><span>Senior Graphic Designer</span><span class="avail">Open to remote roles · GMT-3</span></div>
+  <div class="folio eyebrow"><span>Portfolio · 2026</span><span>Graphic Designer · Product brands &amp; e&#8209;commerce</span><span class="avail">Open to remote roles · GMT-3</span></div>
   <div class="g12">
     <h1><span>From the brief</span><span>to every</span><span><em>format.</em></span></h1>
-    <div class="intro"><p><b>I'm Erosnei, a graphic designer with 10+ years in brand identity, packaging, print and campaigns.</b> I read the brief, find one idea that holds it together, and carry it through logo, packaging, print, signage, decks and social.</p></div>
+    <div class="intro"><p><b>I'm Erosnei, a graphic designer for product brands and e-commerce.</b> For 10+ years I've designed brands, packaging and campaigns. I read the brief, find one idea that holds it together, and carry it from the pack and the shelf to product images, ads, landing pages and social.</p></div>
     <div class="cta"><a class="btn" href="#work">See the case studies ↓</a><a class="btn ghost" href="{CV}" download>Résumé (PDF)</a><a class="btn ghost" href="{LINKEDIN}" target="_blank" rel="noopener">LinkedIn</a></div>
     <div class="facts" role="list">
       <div role="listitem"><b>10+</b><span>years designing for brands, agencies and in-house teams</span></div>
@@ -164,14 +164,14 @@ def page():
 </div></section>
 
 <section class="sec" id="work" style="padding-top:clamp(24px,3vw,48px)"><div class="wrap">
-  <div class="sec-head"><div><span class="eyebrow red">Selected case studies</span><h2>Five briefs,<br>five systems</h2></div><p>Each case shows where the project started, the layout and type decisions that solved it, and the final pieces across formats. Click a case to read it.</p></div>
+  <div class="sec-head"><div><span class="eyebrow red">Selected case studies</span><h2>Five briefs,<br>five systems</h2></div><p>Product brands first: packaging, retail and launch work for three consumer brands, then two full identity systems. Each case shows the brief, the layout and type decisions, and the final pieces across formats.</p></div>
   {cases}
   {matrix()}
 </div></section>
 
 <section class="sec" id="other"><div class="wrap">
-  <div class="sec-head"><div><span class="eyebrow red">Other work</span><h2>Campaigns, ads<br>and pages</h2></div><p>Recent work for agencies, shown as covers. Clients are named by sector. Click a cover to see the pieces.</p></div>
-  <div class="sub"><h3>Paid social and campaign systems</h3><span class="eyebrow">2025–2026</span></div>
+  <div class="sec-head"><div><span class="eyebrow red">Other work</span><h2>Product images,<br>ads and pages</h2></div><p>Recent work for agencies, shown as covers. Clients are named by sector. Click a cover to see the pieces.</p></div>
+  <div class="sub"><h3>Product imagery, retail ads and social</h3><span class="eyebrow">2025–2026</span></div>
   <div class="others">{cards}</div>
   {hidden}
   <div class="sub" id="reel"><h3>Showreel</h3><span class="eyebrow">56 s · sound on</span></div>
@@ -192,11 +192,11 @@ def page():
   <figure class="rv"><img src="assets/eros-retrato.webp" alt="Portrait of Erosnei Pereira Rosa" loading="lazy"></figure>
   <div class="txt rv">
     <span class="eyebrow red">About</span>
-    <p class="lead" style="margin-top:14px">Hi, I'm Erosnei. I make brands work on paper, on shelves, on walls and on screens.</p>
+    <p class="lead" style="margin-top:14px">Hi, I'm Erosnei. I make product brands work on the shelf, in the feed and everywhere in between.</p>
     <p>I've been a designer since 2010. I started in-house at a hospital, where I led the creative team and designed the fundraising decks. Then I spent several years as Senior Art Director and Creative Lead at an agency, leading a team of five designers on work for clients such as Santander and Cencosud.</p>
     <p>Today I run Cross Design Studio, my brand identity practice, where the five case studies above were made. I also design campaign and social work for a growth marketing agency. I'm looking for a remote role with a team in the US, Canada or Europe, full-time or on contract.</p>
     <div class="cols">
-      <div><h4>Disciplines</h4><ul><li>Brand identity and guides</li><li>Packaging and die lines</li><li>Editorial, decks and print</li><li>Signage and environment</li><li>Campaigns, social and motion</li></ul></div>
+      <div><h4>Disciplines</h4><ul><li>Packaging and die lines</li><li>Brand identity and guides</li><li>Retail, POS and print</li><li>Product imagery and compositing</li><li>Ads, landing pages, social and motion</li></ul></div>
       <div><h4>Tools</h4><ul><li>Illustrator · InDesign · Photoshop</li><li>Figma</li><li>After Effects · Premiere Pro</li><li>Remotion (video in code)</li><li>Firefly · Gemini · ChatGPT · Claude</li></ul></div>
       <div><h4>Working with me</h4><ul><li>GMT-3, full overlap with US Eastern</li><li>English: advanced (C1)</li><li>Portuguese: native</li><li>Full-time, or contract via Deel / Remote</li><li>Bachelor's in Advertising</li></ul></div>
     </div>
@@ -206,7 +206,7 @@ def page():
 <section class="contact" id="contact"><div class="wrap">
   <span class="eyebrow" style="color:#f0a196">Get in touch</span>
   <h2 style="margin-top:16px"><a href="mailto:{EMAIL}">Have a brief?<br>Let's talk.</a></h2>
-  <p>Open to remote full-time and contract roles: graphic designer, brand designer, packaging designer or art director.</p>
+  <p>Open to remote full-time and contract roles: graphic designer for e-commerce and DTC brands, packaging designer, brand designer or art director.</p>
   <div class="cta"><a class="btn" href="mailto:{EMAIL}">{EMAIL}</a><a class="btn ghost" href="{CV}" download>Résumé (PDF)</a><a class="btn ghost" href="{LINKEDIN}" target="_blank" rel="noopener">LinkedIn</a></div>
 </div></section>
 </main>

@@ -1,5 +1,5 @@
 """Trocas comuns a todas as páginas de case (cabeçalho, rodapé, navegação)."""
-ORDER = ["mochon", "strawplast", "miraculuz", "copagro", "happy-kids"]
+ORDER = ["strawplast", "miraculuz", "copagro", "mochon", "happy-kids"]
 NAMES = {"mochon": "Mochon", "strawplast": "Strawplast", "miraculuz": "Miraculuz",
          "copagro": "Copagro", "happy-kids": "Happy Kids"}
 

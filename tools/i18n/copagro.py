@@ -1,9 +1,9 @@
-TITLE = "Copagro · Brand redesign for a rice cooperative · Erosnei Pereira Rosa"
+TITLE = "Copagro · Brand and packaging redesign for a rice brand · Erosnei Pereira Rosa"
 DESC = "Copagro case study (2023): brand redesign for a rice cooperative founded in 1967. A C that wraps around an O: the seed, the member and free membership. Packaging, launch campaign, trade fair and social."
 
 T = {
     "Redesign da marca de uma cooperativa de arroz fundada em 1967. Um C que abraça um O: a semente e seu núcleo, o cooperado dentro da cooperativa, em verde e amarelo de sol e campo.":
-        "Brand redesign for a rice cooperative founded in 1967. A C that wraps around an O: the seed and its core, the member inside the cooperative, in the green and yellow of sun and field.",
+        "Brand and packaging redesign for a rice cooperative founded in 1967, built to stand out on the supermarket shelf. A C that wraps around an O: the seed and its core, the member inside the cooperative, in the green and yellow of sun and field.",
     "Copagro — Cooperativa Agropecuária de Tubarão": "Copagro, an agricultural cooperative",
     "Tubarão, SC": "Agribusiness · food",
     "Estratégia, marca, embalagens, campanha de lançamento, feira, redes sociais, impressos": "Strategy, logo, packaging, launch campaign, trade fair, social media, print",
