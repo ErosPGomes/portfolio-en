@@ -33,6 +33,11 @@ CASES = [
        idea="A dolphin, the local animal, jumps out of a circle at sunrise. A kit of geometric pieces builds patterns the way kids build with blocks.",
        formats=["Symbol and logo", "Color system", "Two patterns", "Uniforms", "Stationery and badges", "Signage and murals", "Social templates"],
        thumbs=[("13_papelaria-sistema", "Stationery"), ("03_flatlay-uniformes", "Uniforms"), ("22_corredor", "Signage"), ("05_mochila-hero-amarelo", "Kids' gear")]),
+  dict(slug="goli", name="Goli Dreamy Sleep", disc="Concept · Amazon A+ · Meta Ads · Email", year="2026",
+       brief="A self-initiated DTC concept: take one product of a brand that already exists, a sleep gummy, and build everything that sells it, in the brand's current look and within supplement claim rules.",
+       idea="A soft purple dream world made with the real bottle. The wine-red gummy is the only warm spot in every frame, and product shots alternate with text so the page keeps breathing.",
+       formats=["3 Amazon A+ boards", "13 modules", "9 Meta ads", "Feed and Stories", "3 emails", "Icon set", "AI asset library", "Claim compliance"],
+       thumbs=[("aplus", "Amazon A+"), ("ad", "Meta ad"), ("stories", "Stories"), ("email", "Email")]),
 ]
 
 # disciplina -> {slug: nota}
@@ -43,6 +48,7 @@ MATRIX = {
   "miraculuz":  ["Naming", "Logo, monogram", "Boxes, bags", "Menu", "Shop concept", "Instagram grid"],
   "copagro":    ["Archetype", "12 versions", "Rice range", "Billboards", "Fair, fleet", "Stories"],
   "happy-kids": [None, "Symbol, patterns", None, "Stationery", "Signage, murals", "Templates"],
+  "goli":       ["Verbal strategy", None, None, "Emails", None, "A+, Meta ads"],
 }
 
 SOCIAL = [  # (chave do manifesto, título por setor, formatos)
@@ -121,10 +127,10 @@ def page():
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Erosnei Pereira Rosa · Graphic Designer for product brands &amp; e-commerce</title>
-<meta name="description" content="Portfolio of Erosnei Pereira Rosa, graphic designer for product brands and e-commerce: packaging, brand identity, retail and point-of-sale, product imagery, ads and social. Five case studies from brief to every format. Remote, GMT-3.">
+<meta name="description" content="Portfolio of Erosnei Pereira Rosa, graphic designer for product brands and e-commerce: packaging, brand identity, retail and point-of-sale, product imagery, ads and social. Six case studies from brief to every format. Remote, GMT-3.">
 <link rel="canonical" href="https://portfolio.erosgomes.com.br/">
 <meta property="og:title" content="Erosnei Pereira Rosa · Graphic Designer for product brands &amp; e-commerce">
-<meta property="og:description" content="Packaging, brand identity, retail and campaigns for product brands. Five case studies, from the brief to every format.">
+<meta property="og:description" content="Packaging, brand identity, retail and campaigns for product brands. Six case studies, from the brief to every format.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://portfolio.erosgomes.com.br/">
 <meta property="og:image" content="https://portfolio.erosgomes.com.br/assets/cases/strawplast-og.jpg">
@@ -164,7 +170,7 @@ def page():
 </div></section>
 
 <section class="sec" id="work" style="padding-top:clamp(24px,3vw,48px)"><div class="wrap">
-  <div class="sec-head"><div><span class="eyebrow red">Selected case studies</span><h2>Five briefs,<br>five systems</h2></div><p>Product brands first: packaging, retail and launch work for three consumer brands, then two full identity systems. Each case shows the brief, the layout and type decisions, and the final pieces across formats.</p></div>
+  <div class="sec-head"><div><span class="eyebrow red">Selected case studies</span><h2>Six briefs,<br>six systems</h2></div><p>Product brands first: packaging, retail and launch work for three consumer brands, then two full identity systems, and a DTC concept: an Amazon page, Meta ads and emails for a supplement. Each case shows the brief, the layout and type decisions, and the final pieces across formats.</p></div>
   {cases}
   {matrix()}
   <div class="sub" id="reel" style="margin-top:clamp(40px,5vw,72px)"><h3>Showreel · Brand &amp; web</h3><span class="eyebrow">68 s · sound on</span></div>
@@ -196,7 +202,7 @@ def page():
     <span class="eyebrow red">About</span>
     <p class="lead" style="margin-top:14px">Hi, I'm Erosnei. I make product brands work on the shelf, in the feed and everywhere in between.</p>
     <p>I've been a designer since 2010. I started in-house at a hospital, where I led the creative team and designed the fundraising decks. Then I spent several years as Senior Art Director and Creative Lead at an agency, leading a team of five designers on work for clients such as Santander and Cencosud.</p>
-    <p>Today I run Cross Design Studio, my brand identity practice, where the five case studies above were made. I also design campaign and social work for a growth marketing agency. I'm looking for a remote role with a team in the US, Canada or Europe, full-time or on contract.</p>
+    <p>Today I run Cross Design Studio, my brand identity practice, where five of the case studies above were made (the sixth is a self-initiated DTC concept). I also design campaign and social work for a growth marketing agency. I'm looking for a remote role with a team in the US, Canada or Europe, full-time or on contract.</p>
     <div class="cols">
       <div><h4>Disciplines</h4><ul><li>Packaging and die lines</li><li>Brand identity and guides</li><li>Retail, POS and print</li><li>Product imagery and compositing</li><li>Ads, landing pages, social and motion</li></ul></div>
       <div><h4>Tools</h4><ul><li>Illustrator · InDesign · Photoshop</li><li>Figma</li><li>After Effects · Premiere Pro</li><li>Remotion (video in code)</li><li>Firefly · Gemini · ChatGPT · Claude</li></ul></div>
