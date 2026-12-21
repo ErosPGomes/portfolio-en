@@ -96,8 +96,6 @@ CSS_GOLI = """
   .noite .passos span{color:#cdb8e0}
   .citacao{font:800 clamp(26px,3.8vw,54px)/1.05 var(--f-display);letter-spacing:-.01em;max-width:24ch}
   .citacao em{font-style:normal;color:var(--g-lavanda)}
-  .antes-depois{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap)}
-  .antes-depois figcaption{font:400 14px/1.45 var(--f-body);color:var(--grafite);margin-top:12px}
   .regras{list-style:none;padding:0;display:grid;gap:14px;margin-top:8px}
   .regras li{padding:16px 18px;background:#fff;box-shadow:0 0 0 1px var(--verniz)}
   .regras b{display:block;font:700 17px/1.3 var(--f-body);color:var(--g-roxo);margin-bottom:4px}
@@ -247,21 +245,6 @@ body = f"""
       {fig("gen_11_pedestal", "The bottle on a soft pedestal in an empty lavender dream set, made for compositing", "")}
     </div>
     {fig("recortes", "Twenty-five cut-out elements: clouds, moon, stars, gummies from three angles, lemon balm, chamomile, passionflower, tart cherries and bubbles")}
-  </div>
-
-  <section class="texto rv">
-    <div class="wrap">
-      <h2>The first porthole was a washing machine.</h2>
-      <div>
-        <p>AI gets you 80% fast. The other 20% is noticing what's wrong. The first "window to a dream" had a hinged round door: it read as laundry, not sky. I redid it as an airplane window, with a hand holding the bottle at a believable scale.</p>
-      </div>
-    </div>
-  </section>
-  <div class="wrap">
-    <div class="antes-depois rv">
-      <figure>{fig("gen_06_v1_lavadora", "Rejected version: a round hinged door that looks like a washing machine", "").replace('<figure class="">','').replace('</figure>','')}<figcaption><b>Rejected.</b> A hinged round door: it reads as a washing machine.</figcaption></figure>
-      <figure>{fig("gen_06A_janela", "Final version: airplane window with a hand holding the bottle", "").replace('<figure class="">','').replace('</figure>','')}<figcaption><b>Final.</b> An airplane window, with the bottle at a believable scale.</figcaption></figure>
-    </div>
   </div>
 
   <section class="texto rv">
