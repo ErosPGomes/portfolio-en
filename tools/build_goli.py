@@ -29,7 +29,7 @@ CSS_GOLI = """
   .noite .legenda,.noite .legenda-p{color:#bfa6d6}
   /* paleta em mosaico */
   .mosaico{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--gap);margin-top:var(--gap)}
-  .mosaico div{aspect-ratio:1;display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(14px,2vw,28px);color:#fff;font:600 10px/1.5 var(--f-body);letter-spacing:.14em;text-transform:uppercase}
+  .mosaico div{aspect-ratio:1;display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(14px,2vw,28px);color:#fff;font:400 13px/1.45 var(--f-body)}
   .mosaico div b{display:block;font:800 clamp(18px,2.2vw,30px)/1.05 var(--f-display);letter-spacing:-.01em;text-transform:none;margin-bottom:6px}
   .mosaico .claro{color:var(--tinta);box-shadow:inset 0 0 0 1px var(--verniz)}
   .mosaico .big{grid-column:span 2;aspect-ratio:2/1}
@@ -43,18 +43,49 @@ CSS_GOLI = """
   .visor[hidden]{display:none}
   .dica{position:sticky;bottom:14px;display:block;width:max-content;margin:-58px auto 14px;padding:10px 16px;border-radius:999px;background:var(--g-noite);color:#fff;font:600 11px var(--f-body);letter-spacing:.14em;text-transform:uppercase;pointer-events:none;transition:opacity .4s}
   .visor.rolou .dica{opacity:0}
-  /* anúncios */
-  .grade-ads{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--gap)}
-  .grade-ads figure{margin:0}
-  .grade-ads img{border-radius:10px;box-shadow:0 18px 40px -18px rgba(60,10,87,.5)}
-  .grade-ads figcaption{font:600 10px/1.5 var(--f-body);letter-spacing:.14em;text-transform:uppercase;color:var(--grafite);margin-top:10px}
-  .grade-ads figcaption b{display:block;color:var(--tinta);letter-spacing:.06em}
-  @media(min-width:900px){.grade-ads{grid-template-columns:repeat(3,1fr)}.grade-ads.stories{grid-template-columns:repeat(5,1fr)}}
-  .funil{display:inline-block;margin-left:6px;padding:2px 8px;border-radius:999px;background:var(--g-claro);color:var(--g-roxo)}
-  /* e-mails lado a lado */
-  .emails{display:grid;grid-template-columns:1fr;gap:var(--gap)}
-  .emails .visor{height:min(72vh,760px)}
-  @media(min-width:900px){.emails{grid-template-columns:repeat(3,1fr)}}
+  /* corte: imagens do Goli mostram o quadro inteiro */
+  .mod.full img,.par img{aspect-ratio:auto;object-fit:contain;height:auto}
+  .par{align-items:start}
+  /* anúncios simulados no Instagram */
+  .grade-ads{display:grid;grid-auto-flow:column;grid-auto-columns:min(84%,360px);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 18px;scrollbar-width:thin;scrollbar-color:var(--g-lavanda) transparent}
+  .grade-ads>figure{margin:0;scroll-snap-align:start}
+  @media(min-width:900px){.grade-ads{grid-auto-flow:row;grid-template-columns:repeat(3,1fr);grid-auto-columns:auto;gap:40px 32px;overflow:visible;padding:0}}
+  .grade-ads figcaption{font:400 14px/1.45 var(--f-body);color:var(--grafite);margin-top:14px}
+  .grade-ads figcaption b{font-weight:600;color:var(--tinta)}
+  .ig{--ui:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font:400 14px/1.35 var(--ui);color:#000;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 0 0 1px rgba(0,0,0,.08),0 24px 48px -24px rgba(60,10,87,.45)}
+  .ig-top{display:flex;align-items:center;gap:10px;padding:10px 12px}
+  .ig-av{width:32px;height:32px;border-radius:50%;flex:none}
+  .ig-nome{font-weight:600;font-size:14px;line-height:1.15;display:flex;align-items:center;gap:4px}
+  .ig-nome svg{width:13px;height:13px}
+  .ig-sub{font-size:12px;color:#444}
+  .ig-mais{margin-left:auto;width:20px;height:20px}
+  .ig>img{display:block;width:100%;height:auto;border-radius:0!important;box-shadow:none!important}
+  .ig-cta{display:flex;align-items:center;justify-content:space-between;padding:11px 14px;color:#fff;font-weight:600;font-size:14px}
+  .ig-cta svg{width:16px;height:16px}
+  .ig-acoes{display:flex;gap:16px;padding:10px 14px 6px}
+  .ig-acoes svg{width:24px;height:24px}
+  .ig-acoes .sv{margin-left:auto}
+  .ig-txt{padding:0 14px 14px;font-size:14px}
+  .ig-txt p{margin:0 0 4px}
+  .ig-txt .cinza{color:#737373}
+  /* stories */
+  .igs{--ui:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;position:relative;aspect-ratio:9/16;border-radius:18px;overflow:hidden;background:#111;font:400 14px/1.3 var(--ui);color:#fff;box-shadow:0 24px 48px -24px rgba(60,10,87,.55)}
+  .igs>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:0!important;box-shadow:none!important}
+  .igs-top{position:absolute;inset:0 0 auto;padding:10px 12px 0;background:linear-gradient(rgba(0,0,0,.28),transparent)}
+  .igs-barra{display:flex;gap:3px;margin-bottom:10px}
+  .igs-barra i{flex:1;height:2px;border-radius:2px;background:rgba(255,255,255,.4);overflow:hidden}
+  .igs-barra i:first-child{background:#fff}
+  .igs-barra i:nth-child(2)::before{content:"";display:block;width:40%;height:100%;background:#fff}
+  .igs-top .linha{display:flex;align-items:center;gap:8px;padding-bottom:12px}
+  .igs-top .ig-av{width:30px;height:30px}
+  .igs-top .ig-sub{color:rgba(255,255,255,.85)}
+  .igs-top svg{width:22px;height:22px}
+  .igs-top .dir{margin-left:auto;display:flex;gap:14px}
+  .igs-bx{position:absolute;inset:auto 0 0;display:flex;flex-direction:column;align-items:center;gap:6px;padding:0 0 22px;background:linear-gradient(transparent,rgba(0,0,0,.22))}
+  .igs-bx svg{width:18px;height:18px}
+  .igs-bx span{background:#fff;color:#000;font-weight:600;font-size:14px;padding:9px 20px;border-radius:999px;box-shadow:0 2px 10px rgba(0,0,0,.18)}
+  /* e-mails: um por vez, no tamanho de leitura */
+  .visor.email{max-width:680px;margin-inline:auto}
   /* processo */
   .passos{list-style:none;padding:0;display:grid;gap:0;counter-reset:p;margin-top:8px}
   .passos li{display:grid;grid-template-columns:44px 1fr;gap:16px;padding:18px 0;border-top:1px solid var(--verniz)}
@@ -66,28 +97,59 @@ CSS_GOLI = """
   .citacao{font:800 clamp(26px,3.8vw,54px)/1.05 var(--f-display);letter-spacing:-.01em;max-width:24ch}
   .citacao em{font-style:normal;color:var(--g-lavanda)}
   .antes-depois{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap)}
-  .antes-depois figcaption{font:600 10px/1.5 var(--f-body);letter-spacing:.14em;text-transform:uppercase;color:var(--grafite);margin-top:10px}
+  .antes-depois figcaption{font:400 14px/1.45 var(--f-body);color:var(--grafite);margin-top:12px}
   .regras{list-style:none;padding:0;display:grid;gap:14px;margin-top:8px}
   .regras li{padding:16px 18px;background:#fff;box-shadow:0 0 0 1px var(--verniz)}
-  .regras b{display:block;font:600 13px var(--f-body);letter-spacing:.08em;text-transform:uppercase;color:var(--g-roxo);margin-bottom:4px}
+  .regras b{display:block;font:700 17px/1.3 var(--f-body);color:var(--g-roxo);margin-bottom:4px}
 """
 
-ADS = [("1_1", "Sleep Better &amp; Longer.†", "Top of funnel", "Taste first"),
-       ("1_2", "Made for Every Sleep Style", "Top of funnel", "The brand's sleep-position quiz"),
-       ("1_3", "Chew. Unwind. Wake Up Refreshed.†", "Middle", "Three steps, one gummy"),
-       ("2_1", "Ingredients You Can Pronounce", "Middle", "Formula, in plain words"),
-       ("2_2", "All Dream. Zero Artificial Extras.", "Middle", "What's left out"),
-       ("2_3", "More Than Just Melatonin.†", "Top / middle", "Five ingredients in orbit"),
-       ("3_1", "Upgrade Your Bedtime Pill Today", "Retargeting", "Pill vs. gummy"),
-       ("3_2", "Try It, Risk-Free!", "Retargeting", "Reviews + refund"),
-       ("3_3", "Two Gummies. Thirty Dreamy Nights.", "Retargeting", "The ritual, the guarantee")]
+ADS = [("1_1", "Top of funnel", "Taste first", "Shop now", "Say hello to the sleep of your dreams. Two heavenly little Goli® gummies help you Fall Asleep Faster &amp; Stay Asleep Longer.†"),
+       ("1_2", "Top of funnel", "The brand's sleep-position quiz", "Learn more", "Starfish or Free Faller? Chew 2 Goli® Dreamy Sleep Gummies at bedtime and drift off into the sleep of your dreams tonight."),
+       ("1_3", "Middle", "Three steps, one gummy", "Shop now", "Skip the pills. Two delicious Goli® Dreamy Sleep Gummies help you Relax &amp; Calm the Mind† and Wake Up Rested.†"),
+       ("2_1", "Middle", "The formula, in plain words", "Learn more", "Melatonin 5 mg, Lemon Balm 90 mg, Magnesium 50 mg, Vitamin D2 &amp; a 40 mg Herbal Blend, all in 2 heavenly Goli® gummies."),
+       ("2_2", "Middle", "What's left out", "Shop now", "Vegan, gluten-free, non-GMO &amp; gelatin-free. Zero artificial sweeteners or synthetic colors, just 2 delicious gummies."),
+       ("2_3", "Top / middle", "Five ingredients in orbit", "Shop now", "5 mg Melatonin meets 90 mg Lemon Balm, 50 mg Magnesium, Vitamin D2 &amp; Tart Cherry, Chamomile &amp; Passionflower in 2 gummies.†"),
+       ("3_1", "Retargeting", "Pill vs. gummy, format only", "Shop now", "Typical melatonin pill: chalky &amp; dry. Goli® Dreamy Sleep: 2 delicious vegan gummies with Lemon Balm &amp; Magnesium.†"),
+       ("3_2", "Retargeting", "Reviews and the refund", "Shop now", "1,000,000+ brand reviews, 100K+ retailers &amp; a 100% hassle-free refund. Ready to meet the sleep of your dreams?"),
+       ("3_3", "Retargeting", "The ritual and the guarantee", "Shop now", "Two Goli® Dreamy Sleep Gummies at bedtime help you Wake Up Rested &amp; Refreshed.† Backed by a 100% hassle-free refund.")]
+COR = {"1": "#743D98", "2": "#5D0173", "3": "#3C0A57"}
+LIKES = {"1_1": "2,184", "1_2": "1,906", "1_3": "1,347", "2_1": "988", "2_2": "1,122", "2_3": "1,415", "3_1": "1,731", "3_2": "2,560", "3_3": "1,268"}
+
+I_VER = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#0095F6" d="M12 1.5l2.6 1.9 3.2-.1 1 3.1 2.6 1.9-1 3.1 1 3.1-2.6 1.9-1 3.1-3.2-.1L12 22.5l-2.6-1.9-3.2.1-1-3.1-2.6-1.9 1-3.1-1-3.1 2.6-1.9 1-3.1 3.2.1z"/><path fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M7.8 12.2l2.8 2.8 5.6-5.8"/></svg>'
+I_MAIS = '<svg class="ig-mais" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg>'
+I_SETA = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+_st = 'fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"'
+I_ACOES = (f'<svg viewBox="0 0 24 24" aria-hidden="true"><path {_st} d="M16.8 3.6c-2 0-3.7 1.2-4.8 2.9C10.9 4.8 9.2 3.6 7.2 3.6 4.3 3.6 2 6 2 9c0 5.7 9.1 11 10 11.4.9-.4 10-5.7 10-11.4 0-3-2.3-5.4-5.2-5.4z"/></svg>'
+           f'<svg viewBox="0 0 24 24" aria-hidden="true"><path {_st} d="M20.7 16.4A9.5 9.5 0 1 0 17 20.3L21.5 21.5z"/></svg>'
+           f'<svg viewBox="0 0 24 24" aria-hidden="true"><path {_st} d="M22 3L9.2 10.1M22 3l-7 18-4.6-8.9L2 8.6z"/></svg>'
+           f'<svg class="sv" viewBox="0 0 24 24" aria-hidden="true"><path {_st} d="M19.5 21l-7.5-6.6L4.5 21V3h15z"/></svg>')
+I_X = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg>'
+I_MAIS_B = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="#fff"><circle cx="5" cy="12" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="19" cy="12" r="1.7"/></svg>'
+I_SOBE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 15l7-7 7 7" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+AV = '<img class="ig-av" src="img/ig_avatar.webp" width="32" height="32" alt="">'
+
+def legenda(k, f, a):
+    return f'<figcaption><b>Ad {k.replace("_", ".")}</b> · {E(f)} · {E(a)}</figcaption>'
 
 def ads(kind):
     out = []
-    for k, t, f, a in ADS:
+    for k, f, a, cta, txt in ADS:
         n = f"ad_{k}_{kind}"
-        out.append(f'<figure><img src="img/{n}.webp" {wh(n)} loading="lazy" alt="Meta ad, {kind}: {E(html.unescape(t))}"><figcaption><b>{t}</b>{E(a)}<span class="funil">{E(f)}</span></figcaption></figure>')
+        alt = f"Instagram {kind} ad mockup for Goli Dreamy Sleep, ad {k.replace('_', '.')}"
+        if kind == "feed":
+            card = (f'<div class="ig"><div class="ig-top">{AV}<div><div class="ig-nome">goli {I_VER}</div><div class="ig-sub">Sponsored</div></div>{I_MAIS}</div>'
+                    f'<img src="img/{n}.webp" {wh(n)} loading="lazy" alt="{E(alt)}">'
+                    f'<div class="ig-cta" style="background:{COR[k[0]]}">{cta}{I_SETA}</div>'
+                    f'<div class="ig-acoes">{I_ACOES}</div>'
+                    f'<div class="ig-txt"><p><b>{LIKES[k]} likes</b></p><p><b>goli</b> {txt}</p><p class="cinza">View all comments</p></div></div>')
+        else:
+            card = (f'<div class="igs"><img src="img/{n}.webp" {wh(n)} loading="lazy" alt="{E(alt)}">'
+                    f'<div class="igs-top"><div class="igs-barra"><i></i><i></i><i></i></div><div class="linha">{AV}<div><div class="ig-nome">goli {I_VER}</div><div class="ig-sub">Sponsored</div></div><div class="dir">{I_MAIS_B}{I_X}</div></div></div>'
+                    f'<div class="igs-bx">{I_SOBE}<span>{cta}</span></div></div>')
+        out.append(f'<figure>{card}{legenda(k, f, a)}</figure>')
     return "".join(out)
+
+EM = [(1, 'Email 1 · Welcome', 'Email 1: Sleep Better and Longer, three benefits and the bedtime ritual'), (2, 'Email 2 · Formula', 'Email 2: Meet the Dream Team, five ingredients and what stays out'), (3, 'Email 3 · Proof', 'Email 3: Try it risk-free, reviews, pill comparison and guarantee')]
 
 BOARDS = [("board1", "Board 1 · Say hello", "Amazon A+ board 1: hero, benefits, brand story and bedtime ritual"),
           ("board2", "Board 2 · Ingredients", "Amazon A+ board 2: ingredient hero, dose map, plant-based badges and what's in / what's out"),
@@ -107,7 +169,7 @@ body = f"""
   <section class="abre">
     <div class="wrap">
       <div class="folio"><a href="/#work">← Case studies</a><span>Case 06 / 06</span></div>
-      <h1><small>Goli Dreamy Sleep · concept</small>Dreamy<br>Sleep<span class="ponto">.</span></h1>
+      <h1>Dreamy<br>Sleep<span class="ponto">.</span></h1>
       <div class="lede">
         <p>A full selling kit for one product of a brand that already exists: three Amazon A+ boards, nine Meta ads in feed and Stories, and three emails. Same brand, one new world for the sleep gummy: purple, soft, a little sleepy.</p>
         <dl class="ficha">
@@ -126,7 +188,6 @@ body = f"""
 
   <section class="texto rv">
     <div class="wrap">
-      <span class="num">01 — The brief I gave myself</span>
       <h2>Not a rebrand. A product that needs to sell.</h2>
       <div>
         <p>Goli is a gummy brand built on Amazon and paid social. Its brand is set: the bottle, the type, the playful voice. What I wanted to show is the work that comes after the brand: taking one product, Dreamy Sleep, and building everything that sells it.</p>
@@ -137,7 +198,6 @@ body = f"""
 
   <section class="texto rv">
     <div class="wrap">
-      <span class="num">02 — Research</span>
       <h2>343 references, then only the purple ones.</h2>
       <div>
         <p>I collected references from Pinterest, Behance, Dribbble, The Dieline and Packaging of the World and sorted them by direction: one-color worlds, exploding ingredients, x-ray callouts, Amazon grids, studio sculpture, trust signals.</p>
@@ -149,7 +209,6 @@ body = f"""
 
   <section class="texto rv">
     <div class="wrap">
-      <span class="num">03 — The product</span>
       <h2>Read the label before designing anything.</h2>
       <div>
         <p>Every number in this project comes from the real label: 5 mg melatonin, 90 mg lemon balm, 50 mg magnesium, 5 mcg vitamin D2, a 40 mg herbal blend, 60 gummies, 30 servings, not for children. Nothing invented.</p>
@@ -159,11 +218,11 @@ body = f"""
   </section>
   <div class="wrap">
     <div class="mosaico rv" aria-label="Dreamy Sleep palette">
-      <div class="big" style="background:#5D0173"><b>Sleep Purple</b>#5D0173 · label</div>
+      <div class="big" style="background:#5D0173"><b>Sleep Purple</b>#5D0173<br>On the label</div>
       <div style="background:#3C0A57"><b>Night</b>#3C0A57</div>
       <div style="background:#743D98"><b>Ad Purple</b>#743D98</div>
       <div style="background:#875292"><b>Lavender</b>#875292</div>
-      <div style="background:#731E37"><b>Gummy Wine</b>#731E37 · the warm spot</div>
+      <div style="background:#731E37"><b>Gummy Wine</b>#731E37<br>The warm spot</div>
       <div class="claro" style="background:#E9DDF3"><b>Cloud</b>#E9DDF3</div>
       <div class="claro" style="background:#FFFFFF"><b>Cap White</b>#FFFFFF</div>
     </div>
@@ -171,7 +230,6 @@ body = f"""
 
   <section class="texto rv">
     <div class="wrap">
-      <span class="num">04 — The world</span>
       <h2>A purple dream, made with the real bottle.</h2>
       <div>
         <p>I generated the scenes in Gemini with Goli's real packshot attached as the reference, so the label stays the label. No text in any image: all type is set later, live, in Figma.</p>
@@ -180,21 +238,19 @@ body = f"""
     </div>
   </section>
   <div class="wrap">
-    <div class="tri rv">
+    <div class="par rv">
       {fig("gen_03_gomas", "Bottle tipped over on a cloud, wine-red gummies spilling out", "")}
       {fig("gen_05_portal", "Giant circular portal with a crescent moon and a cloud staircase leading to the bottle", "")}
-      {fig("gen_06A_janela", "A hand holding the bottle at an airplane window, purple dream sky outside", "")}
     </div>
     <div class="par rv mod">
       {fig("gen_04_cetim", "Bottle wrapped in lavender satin with chamomile and lemon balm", "")}
-      {fig("gen_08_macro", "Macro of five translucent wine-red gummies on lavender satin", "")}
+      {fig("gen_11_pedestal", "The bottle on a soft pedestal in an empty lavender dream set, made for compositing", "")}
     </div>
     {fig("recortes", "Twenty-five cut-out elements: clouds, moon, stars, gummies from three angles, lemon balm, chamomile, passionflower, tart cherries and bubbles")}
   </div>
 
   <section class="texto rv">
     <div class="wrap">
-      <span class="num">04b — What I threw away</span>
       <h2>The first porthole was a washing machine.</h2>
       <div>
         <p>AI gets you 80% fast. The other 20% is noticing what's wrong. The first "window to a dream" had a hinged round door: it read as laundry, not sky. I redid it as an airplane window, with a hand holding the bottle at a believable scale.</p>
@@ -203,14 +259,13 @@ body = f"""
   </section>
   <div class="wrap">
     <div class="antes-depois rv">
-      <figure>{fig("gen_06_v1_lavadora", "Rejected version: a round hinged door that looks like a washing machine", "").replace('<figure class="">','').replace('</figure>','')}<figcaption>Rejected · reads as a washing machine</figcaption></figure>
-      <figure>{fig("gen_06A_janela", "Final version: airplane window with a hand holding the bottle", "").replace('<figure class="">','').replace('</figure>','')}<figcaption>Final · airplane window</figcaption></figure>
+      <figure>{fig("gen_06_v1_lavadora", "Rejected version: a round hinged door that looks like a washing machine", "").replace('<figure class="">','').replace('</figure>','')}<figcaption><b>Rejected.</b> A hinged round door: it reads as a washing machine.</figcaption></figure>
+      <figure>{fig("gen_06A_janela", "Final version: airplane window with a hand holding the bottle", "").replace('<figure class="">','').replace('</figure>','')}<figcaption><b>Final.</b> An airplane window, with the bottle at a believable scale.</figcaption></figure>
     </div>
   </div>
 
   <section class="texto rv">
     <div class="wrap">
-      <span class="num">05 — Icons and type</span>
       <h2>One icon family, two colors.</h2>
       <div>
         <p>26 icons from Phosphor (open source, duotone), picked for the topics on the label: melatonin, lemon balm, chamomile, passionflower, tart cherry, magnesium, vitamin D, the four sleep positions from Goli's quiz, and the badges. "Non-GMO" and "Gelatin-free" got a strike at the same stroke weight.</p>
@@ -222,7 +277,6 @@ body = f"""
 
   <section class="noite texto">
     <div class="wrap">
-      <span class="num">06 — Words</span>
       <p class="citacao">“Bedtime shouldn’t feel like a chore. <em>It should taste like a dream.</em>”</p>
       <div>
         <p>I wrote the brief for the verbal strategy and used Gemini as a copy partner: big idea, message pillars, do/don't tone, and every headline, ad text and email. Then I edited it the way a supplement brand's legal team would.</p>
@@ -232,7 +286,6 @@ body = f"""
 
   <section class="texto rv">
     <div class="wrap">
-      <span class="num">07 — Amazon A+</span>
       <h2>Three boards, thirteen modules.</h2>
       <div>
         <p>Board 1 sells the feeling, board 2 explains the formula, board 3 removes the last doubts: reviews, a refund, a comparison with the usual melatonin pill, the night step by step, and an FAQ.</p>
@@ -250,11 +303,10 @@ body = f"""
 
   <section class="texto rv">
     <div class="wrap">
-      <span class="num">08 — Meta Ads</span>
       <h2>Nine ads for three moments.</h2>
       <div>
         <p>Three ads come out of each board. The first ones introduce the taste and the dream; the middle ones explain the formula to people comparing labels; the last ones go to people who visited and didn't buy: reviews, the refund, a two-gummy ritual.</p>
-        <p>Stories reuse the feed framing. The top 250 px and bottom 340 px, where Instagram's buttons sit, are filled with the scene's own color instead of a zoomed-in photo.</p>
+        <p>Shown here the way they run on Instagram, with the call-to-action bar and buttons. Stories reuse the feed framing: the top 250 px and bottom 340 px, where Instagram's buttons sit, are filled with the scene's own color instead of a zoomed-in photo.</p>
       </div>
     </div>
   </section>
@@ -269,7 +321,6 @@ body = f"""
 
   <section class="texto rv">
     <div class="wrap">
-      <span class="num">08b — The boring side</span>
       <h2>The comparison needed a dull pill.</h2>
       <div>
         <p>For the pill-versus-gummy ad I generated the opposite of the brand on purpose: an unbranded gray bottle, chalky tablets, a glass of water, flat office light. No competitor names, no claims about them, only the format.</p>
@@ -280,7 +331,6 @@ body = f"""
 
   <section class="texto rv">
     <div class="wrap">
-      <span class="num">09 — Email</span>
       <h2>Same story, in the inbox.</h2>
       <div>
         <p>One email per board, 600 px wide: the welcome with the three benefits and the bedtime ritual, the formula email with what stays out of the bottle, and the conversion email with reviews, the pill comparison and the guarantee. Every one ends with a P.S. in the brand's voice.</p>
@@ -288,14 +338,15 @@ body = f"""
     </div>
   </section>
   <div class="wrap rv">
-    <div class="emails">
-      {"".join(f'<div class="visor" tabindex="0" aria-label="Email {i}"><img src="img/email_{i}.webp" {wh(f"email_{i}")} loading="lazy" alt="{E(a)}"><span class="dica">Scroll ↓</span></div>' for i, a in [(1, "Email 1: Sleep Better and Longer, three benefits and the bedtime ritual"), (2, "Email 2: Meet the Dream Team, five ingredients and what stays out"), (3, "Email 3: Try it risk-free, reviews, pill comparison and guarantee")])}
+    <div class="abas" role="tablist" aria-label="Emails">
+      {"".join(f'<button role="tab" aria-selected="{"true" if i == 1 else "false"}" aria-controls="e-{i}" id="te-{i}">{E(t)}</button>' for i, t, a in EM)}
     </div>
+    {"".join(f'<div class="visor email" role="tabpanel" id="e-{i}" aria-labelledby="te-{i}" tabindex="0"{"" if i == 1 else " hidden"}><img src="img/email_{i}.webp" {wh(f"email_{i}")} loading="lazy" alt="{E(a)}"><span class="dica">Scroll inside the email ↓</span></div>' for i, t, a in EM)}
+    <p class="legenda-p">600 px wide, shown at reading size.</p>
   </div>
 
   <section class="texto rv">
     <div class="wrap">
-      <span class="num">10 — The rules</span>
       <h2>Supplement ads live or die by the fine print.</h2>
       <ul class="regras">
         <li><b>The dagger (†)</b>Every claim about what the product does (fall asleep faster, calm the mind) carries a † that points to the FDA disclaimer. Headlines that promise nothing don't get one.</li>
@@ -308,7 +359,6 @@ body = f"""
 
   <section class="noite texto">
     <div class="wrap">
-      <span class="num">11 — How it was made</span>
       <h2>A small pipeline, mostly me deciding.</h2>
       <ol class="passos">
         <li><div><b>Research and label reading</b><span>343 references sorted by direction; product sheet from the real label.</span></div></li>
