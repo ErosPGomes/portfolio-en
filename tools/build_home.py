@@ -8,6 +8,11 @@ LINKEDIN = "https://www.linkedin.com/in/eros-pereira-rosa/"
 CV = "assets/Erosnei_Pereira_Rosa_Resume.pdf"
 
 CASES = [
+  dict(slug="olly", name="OLLY Women's Multi", disc="Concept · 3D · Amazon A+ · Meta Ads · Email · Video", year="2026",
+       brief="A self-initiated DTC concept: the spin video on the Target listing scrambles the label, and the Amazon page shows other products. Sell the women's multivitamin and make its label readable.",
+       idea="Rebuild the jar in Blender with the real label and use it everywhere: A+ modules, ads, emails and three videos, on the painted sets from OLLY's own films.",
+       formats=["3D product", "3 Amazon A+ boards", "12 modules", "9 Meta ads", "Feed and Stories", "3 emails", "Three 15-second videos", "Claim compliance"],
+       thumbs=[("aplus", "Amazon A+"), ("ad", "Meta ad"), ("video", "Video"), ("email", "Email")]),
   dict(slug="seed", name="Seed DS-01", disc="Concept · Amazon A+ · Meta Ads · Email · Video", year="2026",
        brief="A self-initiated DTC concept: Seed's Amazon page for its daily probiotic explains the science well but shows no people. Redesign it without losing the evidence.",
        idea="Keep Seed's green and add a person, plants and the pomegranate that is the real prebiotic. In the video, 24 seeds turn into the 24 strains.",
@@ -54,6 +59,7 @@ MATRIX = {
   "copagro":    ["Archetype", "12 versions", "Rice range", "Billboards", "Fair, fleet", "Stories"],
   "happy-kids": [None, "Symbol, patterns", None, "Stationery", "Signage, murals", "Templates"],
   "goli":       ["Verbal strategy", None, None, "Emails", None, "A+, Meta ads"],
+  "olly":       ["Verbal strategy", None, None, "Emails", None, "3D, A+, ads, videos"],
   "seed":       ["Verbal strategy", None, None, "Emails", None, "A+, ads, video"],
 }
 
@@ -133,13 +139,13 @@ def page():
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Erosnei Pereira Rosa · Graphic Designer for product brands &amp; e-commerce</title>
-<meta name="description" content="Portfolio of Erosnei Pereira Rosa, graphic designer for product brands and e-commerce: Amazon A+ pages, Meta ads, email and motion for DTC, plus packaging, brand identity and retail. Seven case studies from brief to every format. Remote, GMT-3.">
+<meta name="description" content="Portfolio of Erosnei Pereira Rosa, graphic designer for product brands and e-commerce: Amazon A+ pages, Meta ads, email and motion for DTC, plus packaging, brand identity and retail. Eight case studies from brief to every format. Remote, GMT-3.">
 <link rel="canonical" href="https://portfolio.erosgomes.com.br/">
 <meta property="og:title" content="Erosnei Pereira Rosa · Graphic Designer for product brands &amp; e-commerce">
-<meta property="og:description" content="Amazon A+ pages, Meta ads, packaging and brand identity for product brands. Seven case studies, from the brief to every format.">
+<meta property="og:description" content="Amazon A+ pages, Meta ads, packaging and brand identity for product brands. Eight case studies, from the brief to every format.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://portfolio.erosgomes.com.br/">
-<meta property="og:image" content="https://portfolio.erosgomes.com.br/assets/cases/seed-og.jpg">
+<meta property="og:image" content="https://portfolio.erosgomes.com.br/assets/cases/olly-og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-48.png" sizes="48x48">
@@ -176,7 +182,7 @@ def page():
 </div></section>
 
 <section class="sec" id="work" style="padding-top:clamp(24px,3vw,48px)"><div class="wrap">
-  <div class="sec-head"><div><span class="eyebrow red">Selected case studies</span><h2>Seven briefs,<br>seven systems</h2></div><p>Two DTC concepts first: Amazon pages, Meta ads, emails and video for supplement brands. Then packaging, retail and launch work for three consumer brands, and two full identity systems. Each case shows the brief, the layout and type decisions, and the final pieces across formats.</p></div>
+  <div class="sec-head"><div><span class="eyebrow red">Selected case studies</span><h2>Eight briefs,<br>eight systems</h2></div><p>Three DTC concepts first: Amazon pages, Meta ads, emails and video for supplement brands. Then packaging, retail and launch work for three consumer brands, and two full identity systems. Each case shows the brief, the layout and type decisions, and the final pieces across formats.</p></div>
   {cases}
   {matrix()}
   <div class="sub" id="reel" style="margin-top:clamp(40px,5vw,72px)"><h3>Showreel · Brand &amp; web</h3><span class="eyebrow">68 s · sound on</span></div>
