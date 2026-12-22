@@ -319,6 +319,7 @@ body = f"""
         <li><div><b>Video</b><span>Blender and Remotion, with music and sound effects from ElevenLabs.</span></div></li>
       </ol>
     </div>
+    <div class="wrap"><video class="making" controls playsinline preload="none" poster="video/breakdown-poster.jpg" width="1280" height="720" aria-label="52-second process video for the OLLY Women's Multi concept, with sound"><source src="video/breakdown.mp4" type="video/mp4"></video><p class="rot">The process in 52 seconds, with the 12 passes behind the 3D render.</p></div>
   </section>
 
   <div class="wrap">
@@ -361,12 +362,12 @@ JS = """
   const vio = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting && !calmo) e.target.play().catch(() => {}); else e.target.pause(); }), { threshold: .15 });
   document.querySelectorAll('video.loop').forEach(v => { if (calmo) { v.removeAttribute('autoplay'); v.controls = true; } vio.observe(v); });
   // um video com som por vez
-  const comSom = [...document.querySelectorAll('.filmes video')]; comSom.forEach(v => v.addEventListener('play', () => comSom.forEach(o => o !== v && o.pause())));
+  const comSom = [...document.querySelectorAll('.filmes video, .making')]; comSom.forEach(v => v.addEventListener('play', () => comSom.forEach(o => o !== v && o.pause())));
 </script>
 """
 
 TITLE = "OLLY Women's Multi · Amazon A+, Meta Ads, Email & Video concept · Erosnei Pereira Rosa"
-DESC = "OLLY Women's Multi concept (2026): a readable 3D jar, three Amazon A+ boards, nine Meta ads, three emails and three 15-second videos."
+DESC = "OLLY Women's Multi concept (2026): a readable 3D jar, three Amazon A+ boards, nine Meta ads, three emails, three 15-second videos and a process breakdown."
 head = f"""<!doctype html>
 <html lang="en">
 <head>
