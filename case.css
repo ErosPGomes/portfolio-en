@@ -1,0 +1,45 @@
+/* Visual 2027 dos cases: entra depois do CSS de cada pagina e troca so a moldura (topo, abertura, textos, rodape).
+   As pecas, paletas e animacoes de cada marca continuam com o CSS proprio. */
+@font-face{font-family:"Libre Franklin";src:url("/assets/fonts/libre-franklin-var-latin.woff2") format("woff2");font-weight:100 900;font-display:swap}
+:root{
+  --papel:#fff;--tinta:#171716;--grafite:#63635f;--carimbo:#171716;--carimbo-texto:#171716;--verniz:#e6e6e2;
+  --f-display:"Libre Franklin",-apple-system,"Segoe UI",Roboto,sans-serif;
+  --gutter:clamp(20px,4vw,64px);--larg:1680px;--gap:clamp(8px,1vw,16px);--r:clamp(14px,1.4vw,22px);
+}
+body{font-weight:400;letter-spacing:-.011em;-webkit-font-smoothing:antialiased}
+
+.topo{background:rgba(255,255,255,.88);border-bottom:0}
+.topo .wrap{height:72px;gap:20px}
+.marca-eros{font:600 17px/1 var(--f-body,"Libre Franklin",sans-serif);letter-spacing:-.025em;text-transform:none;white-space:nowrap;color:#171716}
+.topo nav{margin-left:auto;gap:clamp(18px,2vw,32px);font:400 15px/1 "Libre Franklin",sans-serif;letter-spacing:-.011em;text-transform:none}
+.topo nav a{color:#63635f}.topo nav a:hover{color:#171716}
+.cta-topo,.cta-topo:hover{display:inline-flex;align-items:center;min-height:40px;padding:0 18px;border:0;border-radius:99px;background:#171716;color:#fff;font:500 15px/1 "Libre Franklin",sans-serif;letter-spacing:-.011em;text-transform:none;white-space:nowrap}
+@media(max-width:760px){.topo nav{display:none}}
+
+.abre{padding:clamp(28px,4vw,64px) 0 clamp(32px,4vw,64px)}
+.folio{font:400 15px/1.3 "Libre Franklin",sans-serif;letter-spacing:-.011em;text-transform:none;color:#63635f;margin-bottom:clamp(40px,7vw,112px)}
+.folio a:hover{color:#171716}
+.abre h1{font-family:"Libre Franklin",sans-serif;font-weight:500;font-size:clamp(46px,9vw,148px);line-height:.95;letter-spacing:-.055em;text-transform:none;font-stretch:100%}
+.abre h1 small{font:400 clamp(16px,1.3vw,20px)/1.3 "Libre Franklin",sans-serif;letter-spacing:-.011em;text-transform:none;color:#63635f;margin-bottom:14px}
+.lede p{font-weight:400;letter-spacing:-.02em;line-height:1.4}
+.ficha{border-top:0;padding-top:0}
+.ficha dt,.tecnica figcaption,.legenda,.num{font:400 15px/1.5 "Libre Franklin",sans-serif;letter-spacing:-.011em;text-transform:none}
+.ficha dt{color:#63635f}
+.ficha dd{font:400 15px/1.45 "Libre Franklin",sans-serif}
+
+.texto .num{color:#63635f}
+.texto h2{font-family:"Libre Franklin",sans-serif;font-weight:500;font-size:clamp(30px,3.9vw,64px);line-height:1.04;letter-spacing:-.045em;text-transform:none;text-wrap:balance}
+.carvao .num,.noite .num{color:inherit;opacity:.75}
+
+/* imagens grandes arredondadas; artes tecnicas ficam como estao */
+.mod.full>img,.par>img,.par>figure>img,.tri>img,.tri>figure>img,.mod.full video{border-radius:var(--r)}
+.mod:not(.par):not(.tri):not(.full),.mosaico>div,.faixa,.paleta:has(>.cor),.visor{border-radius:var(--r);overflow:hidden}
+.visor{overflow-y:auto}
+
+.rolar{background:#171716;color:#fff;font:500 14px/1 "Libre Franklin",sans-serif;letter-spacing:-.011em;text-transform:none;box-shadow:none}
+.fim{border-top:0}
+.fim a.grande{font:500 clamp(40px,6.4vw,112px)/.98 "Libre Franklin",sans-serif;letter-spacing:-.055em;text-transform:none;color:#171716;text-wrap:balance}
+.fim a.grande em{font:inherit}
+.navcase{font:400 16px/1.3 "Libre Franklin",sans-serif;letter-spacing:-.011em;text-transform:none}
+.navcase a{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:99px;background:#e9e9e6}
+.navcase a:hover{background:#dcdcd8}

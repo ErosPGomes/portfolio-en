@@ -189,9 +189,9 @@ def visor(itens, pre, img, cls, dica): return "".join(f'<div class="visor{cls}" 
 body = f"""
 <header class="topo">
   <div class="wrap">
-    <a class="marca-eros" href="/">EROSNEI PEREIRA ROSA.</a>
+    <a class="marca-eros" href="/">Erosnei Pereira Rosa</a>
     <nav aria-label="Main"><a href="/#work">Case studies</a><a href="/#other">Other work</a><a href="/#about">About</a></nav>
-    <a class="cta-topo" href="mailto:eros.pgomes@gmail.com">Get in touch →</a>
+    <a class="cta-topo" href="mailto:eros.pgomes@gmail.com">Get in touch</a>
   </div>
 </header>
 
@@ -328,7 +328,7 @@ body = f"""
 
   <section class="fim">
     <div class="wrap">
-      <a class="grande" href="mailto:eros.pgomes@gmail.com">Working on a product page, ads or launch video? Get in touch →</a>
+      <a class="grande" href="mailto:eros.pgomes@gmail.com">Working on a product page, ads or launch video? Get in touch</a>
       <div class="navcase">
         <a href="/#work">← All case studies</a><a href="/work/seed/">Seed DS-01 →</a>
       </div>
@@ -386,6 +386,7 @@ head = f"""<!doctype html>
 <style>
 {css}{CSS_OLLY}
 </style>
+<link rel="stylesheet" href="/case.css?v=1">
 </head>
 <body>
 """

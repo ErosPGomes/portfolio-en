@@ -156,9 +156,9 @@ BOARDS = [("board1", "Board 1 · Say hello", "Amazon A+ board 1: hero, benefits,
 body = f"""
 <header class="topo">
   <div class="wrap">
-    <a class="marca-eros" href="/">EROSNEI PEREIRA ROSA.</a>
+    <a class="marca-eros" href="/">Erosnei Pereira Rosa</a>
     <nav aria-label="Main"><a href="/#work">Case studies</a><a href="/#other">Other work</a><a href="/#about">About</a></nav>
-    <a class="cta-topo" href="mailto:eros.pgomes@gmail.com">Get in touch →</a>
+    <a class="cta-topo" href="mailto:eros.pgomes@gmail.com">Get in touch</a>
   </div>
 </header>
 
@@ -399,6 +399,7 @@ head = f"""<!doctype html>
 <style>
 {css}{CSS_GOLI}
 </style>
+<link rel="stylesheet" href="/case.css?v=1">
 </head>
 <body>
 """
