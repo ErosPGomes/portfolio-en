@@ -8,6 +8,16 @@ LINKEDIN = "https://www.linkedin.com/in/eros-pereira-rosa/"
 CV = "assets/Erosnei_Pereira_Rosa_Resume.pdf"
 
 CASES = [
+  dict(slug="seed", name="Seed DS-01", disc="Concept · Amazon A+ · Meta Ads · Email · Video", year="2026",
+       brief="A self-initiated DTC concept: Seed's Amazon page for its daily probiotic explains the science well but shows no people. Redesign it without losing the evidence.",
+       idea="Keep Seed's green and add a person, plants and the pomegranate that is the real prebiotic. In the video, 24 seeds turn into the 24 strains.",
+       formats=["3 Amazon A+ boards", "14 modules", "9 Meta ads", "Feed and Stories", "3 emails", "15-second video", "Storyboard", "Claim compliance"],
+       thumbs=[("aplus", "Amazon A+"), ("ad", "Meta ad"), ("video", "Video"), ("email", "Email")]),
+  dict(slug="goli", name="Goli Dreamy Sleep", disc="Concept · Amazon A+ · Meta Ads · Email", year="2026",
+       brief="A self-initiated DTC concept: take one product of a brand that already exists, a sleep gummy, and build everything that sells it, in the brand's current look and within supplement claim rules.",
+       idea="A soft purple dream world made with the real bottle. The wine-red gummy is the only warm spot in every frame, and product shots alternate with text so the page keeps breathing.",
+       formats=["3 Amazon A+ boards", "13 modules", "9 Meta ads", "Feed and Stories", "3 emails", "Icon set", "AI asset library", "Claim compliance"],
+       thumbs=[("aplus", "Amazon A+"), ("ad", "Meta ad"), ("stories", "Stories"), ("email", "Email")]),
   dict(slug="strawplast", name="Strawplast", disc="Product packaging · Retail · Launch", year="2023",
        brief="Heavy-duty black cutlery for barbecues sat on the same shelf as cheap, clear party disposables. The pack had to prove strength before anyone touched it.",
        idea="Dress it like steakhouse gear: a crest-style seal, charred wood and bronze, and a clear window where the black cutlery shows its thickness.",
@@ -33,16 +43,6 @@ CASES = [
        idea="A dolphin, the local animal, jumps out of a circle at sunrise. A kit of geometric pieces builds patterns the way kids build with blocks.",
        formats=["Symbol and logo", "Color system", "Two patterns", "Uniforms", "Stationery and badges", "Signage and murals", "Social templates"],
        thumbs=[("13_papelaria-sistema", "Stationery"), ("03_flatlay-uniformes", "Uniforms"), ("22_corredor", "Signage"), ("05_mochila-hero-amarelo", "Kids' gear")]),
-  dict(slug="goli", name="Goli Dreamy Sleep", disc="Concept · Amazon A+ · Meta Ads · Email", year="2026",
-       brief="A self-initiated DTC concept: take one product of a brand that already exists, a sleep gummy, and build everything that sells it, in the brand's current look and within supplement claim rules.",
-       idea="A soft purple dream world made with the real bottle. The wine-red gummy is the only warm spot in every frame, and product shots alternate with text so the page keeps breathing.",
-       formats=["3 Amazon A+ boards", "13 modules", "9 Meta ads", "Feed and Stories", "3 emails", "Icon set", "AI asset library", "Claim compliance"],
-       thumbs=[("aplus", "Amazon A+"), ("ad", "Meta ad"), ("stories", "Stories"), ("email", "Email")]),
-  dict(slug="seed", name="Seed DS-01", disc="Concept · Amazon A+ · Meta Ads · Email · Video", year="2026",
-       brief="A self-initiated DTC concept: Seed's Amazon page for its daily probiotic explains the science well but shows no people. Redesign it without losing the evidence.",
-       idea="Keep Seed's green and add a person, plants and the pomegranate that is the real prebiotic. In the video, 24 seeds turn into the 24 strains.",
-       formats=["3 Amazon A+ boards", "14 modules", "9 Meta ads", "Feed and Stories", "3 emails", "15-second video", "Storyboard", "Claim compliance"],
-       thumbs=[("aplus", "Amazon A+"), ("ad", "Meta ad"), ("video", "Video"), ("email", "Email")]),
 ]
 
 # disciplina -> {slug: nota}
@@ -133,13 +133,13 @@ def page():
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Erosnei Pereira Rosa · Graphic Designer for product brands &amp; e-commerce</title>
-<meta name="description" content="Portfolio of Erosnei Pereira Rosa, graphic designer for product brands and e-commerce: packaging, brand identity, retail and point-of-sale, product imagery, ads and social. Seven case studies from brief to every format. Remote, GMT-3.">
+<meta name="description" content="Portfolio of Erosnei Pereira Rosa, graphic designer for product brands and e-commerce: Amazon A+ pages, Meta ads, email and motion for DTC, plus packaging, brand identity and retail. Seven case studies from brief to every format. Remote, GMT-3.">
 <link rel="canonical" href="https://portfolio.erosgomes.com.br/">
 <meta property="og:title" content="Erosnei Pereira Rosa · Graphic Designer for product brands &amp; e-commerce">
-<meta property="og:description" content="Packaging, brand identity, retail and campaigns for product brands. Seven case studies, from the brief to every format.">
+<meta property="og:description" content="Amazon A+ pages, Meta ads, packaging and brand identity for product brands. Seven case studies, from the brief to every format.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://portfolio.erosgomes.com.br/">
-<meta property="og:image" content="https://portfolio.erosgomes.com.br/assets/cases/strawplast-og.jpg">
+<meta property="og:image" content="https://portfolio.erosgomes.com.br/assets/cases/seed-og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-48.png" sizes="48x48">
@@ -176,11 +176,11 @@ def page():
 </div></section>
 
 <section class="sec" id="work" style="padding-top:clamp(24px,3vw,48px)"><div class="wrap">
-  <div class="sec-head"><div><span class="eyebrow red">Selected case studies</span><h2>Seven briefs,<br>seven systems</h2></div><p>Product brands first: packaging, retail and launch work for three consumer brands, then two full identity systems, and two DTC concepts: Amazon pages, Meta ads, emails and video for supplements. Each case shows the brief, the layout and type decisions, and the final pieces across formats.</p></div>
+  <div class="sec-head"><div><span class="eyebrow red">Selected case studies</span><h2>Seven briefs,<br>seven systems</h2></div><p>Two DTC concepts first: Amazon pages, Meta ads, emails and video for supplement brands. Then packaging, retail and launch work for three consumer brands, and two full identity systems. Each case shows the brief, the layout and type decisions, and the final pieces across formats.</p></div>
   {cases}
   {matrix()}
   <div class="sub" id="reel" style="margin-top:clamp(40px,5vw,72px)"><h3>Showreel · Brand &amp; web</h3><span class="eyebrow">68 s · sound on</span></div>
-  <div class="g12 reel-row rv"><video class="reel" controls playsinline preload="none" poster="assets/reel/brand-web-poster.jpg" width="1280" height="720"><source src="assets/reel/brand-web-720.mp4" type="video/mp4"></video><p>The five cases above plus ten more identities, then the websites and landing pages I designed and built. Edited in Remotion.</p></div>
+  <div class="g12 reel-row rv"><video class="reel" controls playsinline preload="none" poster="assets/reel/brand-web-poster.jpg" width="1280" height="720"><source src="assets/reel/brand-web-720.mp4" type="video/mp4"></video><p>The five brand cases above plus ten more identities, then the websites and landing pages I designed and built. Edited in Remotion.</p></div>
 </div></section>
 
 <section class="sec" id="other"><div class="wrap">

@@ -166,7 +166,7 @@ body = f"""
   <a class="rolar" href="#continua" aria-label="Scroll to see the project">Scroll to see the project<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
   <section class="abre">
     <div class="wrap">
-      <div class="folio"><a href="/#work">← Case studies</a><span>Case 06 / 07</span></div>
+      <div class="folio"><a href="/#work">← Case studies</a><span>Case 02 / 07</span></div>
       <h1>Dreamy<br>Sleep<span class="ponto">.</span></h1>
       <div class="lede">
         <p>A conversion kit for an existing product: three Amazon A+ boards, nine Meta ads in feed and Stories, and three emails. Same Goli brand, adapted into a soft purple visual system for the sleep gummy.</p>
@@ -351,7 +351,7 @@ body = f"""
     <div class="wrap">
       <a class="grande" href="mailto:eros.pgomes@gmail.com">Need a product page, ads and emails that work as one system? Let's talk →</a>
       <div class="navcase">
-        <a href="/work/happy-kids/">← Happy Kids</a><a href="/work/seed/">Seed DS-01 →</a>
+        <a href="/work/seed/">← Seed DS-01</a><a href="/work/strawplast/">Strawplast →</a>
       </div>
     </div>
   </section>
