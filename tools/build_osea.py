@@ -119,7 +119,7 @@ CSS_OSEA = """
   .filmes video{display:block;width:100%;height:auto;aspect-ratio:9/16;border-radius:20px;background:#4A2C10;box-shadow:0 30px 60px -30px rgba(74,44,16,.6)}
   .filmes h3{font:800 clamp(22px,2vw,30px)/1.05 var(--f-display);letter-spacing:-.01em;margin:0;text-transform:none}
   .filmes p{margin:0;font-size:15px;line-height:1.55;color:var(--grafite)}
-  @media(min-width:900px){.filmes{grid-template-columns:repeat(3,1fr);gap:32px}}
+  @media(min-width:900px){.filmes{grid-template-columns:repeat(2,minmax(0,400px));justify-content:center;gap:56px}}
   @media(max-width:899px){.filmes video{max-width:420px;margin-inline:auto}}
   @media(min-width:900px){.mosaico .cheio{grid-column:1/-1;aspect-ratio:6/1}}
   @media(max-width:899px){.mosaico .cheio{grid-column:span 2;aspect-ratio:2/1}}
@@ -179,6 +179,9 @@ BOARDS = [("board1", "Board 1 · Wear the sea", "Amazon A+ board 1: woman at the
           ("board2", "Board 2 · It starts with a soak", "Amazon A+ board 2: backlit Undaria seaweed, study results next to a portrait, three bottles in different oil colors, and a tattooed arm"),
           ("board3", "Board 3 · Look closer", "Amazon A+ board 3: the bottle against the sunset, a timeline of study results, oil on skin in close-up, and five common questions")]
 
+FILMES = [("osea-inside-the-oil", "A world inside the oil", 16, "The camera pulls back from seaweed underwater to a drop of oil, then to the bottle on the beach. The narration names the seaweed and the four oils. The sea is AI video; the oil and the bottle are 3D."),
+          ("osea-wear-the-sea", "Wear the sea", 15, "The S in the logo becomes a line of oil, the spine of a seaweed blade, four drops and a ring around the study result.*")]
+
 def sec(h2, *ps):
     return f'<section class="texto rv"><div class="wrap"><h2>{h2}</h2><div>' + "".join(f"<p>{p}</p>" for p in ps) + "</div></div></section>"
 def abas(rot, itens, pre): return f'<div class="abas" role="tablist" aria-label="{rot}">' + "".join(f'<button role="tab" aria-selected="{"true" if i == 0 else "false"}" aria-controls="{pre}-{k}" id="t{pre}-{k}">{E(t)}</button>' for i, (k, t, a) in enumerate(itens)) + "</div>"
@@ -200,11 +203,11 @@ body = f"""
       <div class="folio"><a href="/#work">← Case studies</a><span>Case 01 / 09</span></div>
       <h1>OSEA<br>Undaria Algae Body Oil<span class="ponto">.</span></h1>
       <div class="lede">
-        <p>A redesign of OSEA's Amazon page for its fragrance-free seaweed body oil, extended to Meta ads and emails. The current page never shows the seaweed, so I gave it a board of its own.</p>
+        <p>A redesign of OSEA's Amazon page for its fragrance-free seaweed body oil, extended to Meta ads, emails and two short films. The current page never shows the seaweed, so I gave it a board of its own.</p>
         <dl class="ficha">
           <div><dt>Brand</dt><dd>OSEA (self-initiated concept, not affiliated)</dd></div>
           <div><dt>Sector</dt><dd>Skincare · Amazon · Meta Ads</dd></div>
-          <div><dt>Deliverables</dt><dd>3 A+ boards (12 modules) · 9 ads for feed and Stories · 3 emails · 3D bottle in three oil colors</dd></div>
+          <div><dt>Deliverables</dt><dd>3 A+ boards (12 modules) · 9 ads for feed and Stories · 3 emails · Two short films · 3D bottle in three oil colors</dd></div>
           <div><dt>Year</dt><dd>2026</dd></div>
         </dl>
       </div>
@@ -289,6 +292,13 @@ body = f"""
        "One 600 px email per board: a welcome, how seaweed becomes body oil, and the study results after one use and after two weeks.")}
   <div class="wrap rv">{abas("Emails", EM, "e")}{visor(EM, "e", "email_", " email", "Scroll inside the email")}</div>
 
+  {sec("Two films, 16 and 15 seconds.",
+       "Both end on &ldquo;Wear the sea&rdquo;. One follows the seaweed into the oil with a single camera move. The other is built from type, flat color and a line of oil.")}
+  <div class="wrap">
+    <div class="filmes rv">{"".join(f'<article><video controls playsinline preload="none" poster="video/{n}-poster.jpg" width="720" height="1280" aria-label="{E(t)}, {d}-second vertical video with sound"><source src="video/{n}.mp4" type="video/mp4"></video><h3>{E(t)}</h3><p>{x}</p></article>' for n, t, d, x in FILMES)}</div>
+    <p class="rot">*Consumer perception, third-party study, 2 weeks, 53 women ages 25 to 65.</p>
+  </div>
+
   <section class="texto rv">
     <div class="wrap">
       <h2>Keeping claims cosmetic.</h2>
@@ -310,8 +320,10 @@ body = f"""
         <li><div><b>3D</b><span>Bottle, oil and shadows in Blender.</span></div></li>
         <li><div><b>Images</b><span>Gemini.</span></div></li>
         <li><div><b>Layout</b><span>Built in code and placed in Figma as native, editable layers.</span></div></li>
+        <li><div><b>Film</b><span>Google Flow for the underwater shot, Blender for the oil and bottle, and code for the flat-color film.</span></div></li>
       </ol>
     </div>
+    <div class="wrap"><video class="making" controls playsinline preload="none" poster="video/breakdown-poster.jpg" width="1280" height="720" aria-label="53-second process video for the OSEA Undaria Algae Body Oil concept, with music"><source src="video/breakdown.mp4" type="video/mp4"></video><p class="rot">The process in 53 seconds, with the 3D passes and the camera move behind the first film.</p></div>
   </section>
 
   <div class="wrap">
@@ -358,8 +370,8 @@ JS = """
 </script>
 """
 
-TITLE = "OSEA Undaria Algae Body Oil · Amazon A+, Meta Ads & Email concept · Erosnei Pereira Rosa"
-DESC = "OSEA Undaria Algae Body Oil concept (2026): a 3D bottle in three oil colors, three Amazon A+ boards, nine Meta ads and three emails."
+TITLE = "OSEA Undaria Algae Body Oil · Amazon A+, Meta Ads, Email & Film concept · Erosnei Pereira Rosa"
+DESC = "OSEA Undaria Algae Body Oil concept (2026): a 3D bottle in three oil colors, three Amazon A+ boards, nine Meta ads, three emails, two short films and a process breakdown."
 head = f"""<!doctype html>
 <html lang="en">
 <head>
