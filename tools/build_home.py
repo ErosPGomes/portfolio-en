@@ -8,6 +8,12 @@ LINKEDIN = "https://www.linkedin.com/in/eros-pereira-rosa/"
 CV = "assets/Erosnei_Pereira_Rosa_Resume.pdf"
 
 CASES = [
+  dict(slug="osea", focus="70% 50%", line="A seaweed oil that finally shows the seaweed.",
+       name="OSEA Undaria Algae Body Oil", short="OSEA Body Oil", disc="Concept · 3D · Amazon A+ · Meta Ads · Email", year="2026",
+       brief="A self-initiated DTC concept: the Amazon page for OSEA's fragrance-free body oil never shows the seaweed or a face. Put both on the page and keep every claim cosmetic.",
+       idea="Backlit seaweed has the same color as the oil. Seaweed, bottle and skin share one late-sun beach across the Amazon page, ads and emails.",
+       formats=["3D product", "3 Amazon A+ boards", "12 modules", "9 Meta ads", "Feed and Stories", "3 emails", "Claim compliance"],
+       thumbs=[("aplus", "Amazon A+"), ("ad", "Meta ad"), ("oil", "Texture"), ("email", "Email")]),
   dict(slug="olly", focus="82% 50%", line="A jar you can finally read, carried through Amazon, ads, emails and video.",
        name="OLLY Women's Multi", disc="Concept · 3D · Amazon A+ · Meta Ads · Email · Video", year="2026",
        brief="A self-initiated DTC concept: the spin video on the Target listing scrambles the label, and the Amazon page shows other products. Sell the women's multivitamin and make its label readable.",
@@ -103,12 +109,12 @@ def hero_sets():
         tiles = "".join(f'<span class="tile t{n}"><img {attr}="{f}" alt="" style="object-position:{pos}"></span>' for n, (f, pos) in enumerate(files))
         on = " on" if i == 0 else ""
         tab = "" if i == 0 else ' tabindex="-1" aria-hidden="true"'
-        sets += f'<a class="set{on}" href="work/{c["slug"]}/" data-name="{E(c["name"])}" aria-label="{E(c["name"])} case study"{tab}>{tiles}</a>'
+        sets += f'<a class="set{on}" href="work/{c["slug"]}/" data-name="{E(c.get("short", c["name"]))}" aria-label="{E(c["name"])} case study"{tab}>{tiles}</a>'
         bars += f'<button type="button" class="{on.strip()}" aria-label="Show {E(c["name"])}"><i></i></button>'
     return sets, bars
 
 def case_card(i, c):
-    wide = i in (1, 6)
+    wide = i in (1, 4, 7)
     return f'''
 <a class="card rv{' wide' if wide else ''}" href="work/{c["slug"]}/">
   <span class="cover"><img src="assets/cases/{c["slug"]}.webp" alt="" loading="lazy" style="object-position:{c["focus"]}"></span>
@@ -139,19 +145,19 @@ def page():
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Erosnei Pereira Rosa · Graphic Designer for product brands &amp; e-commerce</title>
-<meta name="description" content="Portfolio of Erosnei Pereira Rosa, graphic designer for product brands and e-commerce: Amazon A+ pages, Meta ads, email and motion for DTC, plus packaging, brand identity and retail. Eight case studies from brief to every format. Remote, GMT-3.">
+<meta name="description" content="Portfolio of Erosnei Pereira Rosa, graphic designer for product brands and e-commerce: Amazon A+ pages, Meta ads, email and motion for DTC, plus packaging, brand identity and retail. Nine case studies from brief to every format. Remote, GMT-3.">
 <link rel="canonical" href="https://portfolio.erosgomes.com.br/">
 <meta property="og:title" content="Erosnei Pereira Rosa · Graphic Designer for product brands &amp; e-commerce">
-<meta property="og:description" content="Amazon A+ pages, Meta ads, packaging and brand identity for product brands. Eight case studies, from the brief to every format.">
+<meta property="og:description" content="Amazon A+ pages, Meta ads, packaging and brand identity for product brands. Nine case studies, from the brief to every format.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://portfolio.erosgomes.com.br/">
-<meta property="og:image" content="https://portfolio.erosgomes.com.br/assets/cases/olly-og.jpg">
+<meta property="og:image" content="https://portfolio.erosgomes.com.br/assets/cases/osea-og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-48.png" sizes="48x48">
 <link rel="apple-touch-icon" href="favicon-180.png">
 <link rel="preload" href="assets/fonts/libre-franklin-var-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="home.css?v=11">
+<link rel="stylesheet" href="home.css?v=12">
 <script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">{{"@context":"https://schema.org","@type":"Person","name":"Erosnei Pereira Rosa","alternateName":"Eros","jobTitle":"Graphic Designer, product brands and e-commerce","url":"https://portfolio.erosgomes.com.br/","email":"mailto:{EMAIL}","sameAs":["{LINKEDIN}"],"knowsAbout":["Brand identity","Packaging design","Editorial design","Typography","Print production","Signage","Campaign design"]}}</script>
 </head>
@@ -173,11 +179,11 @@ def page():
     <p>I’m Erosnei, a graphic designer for product brands and <span class="nb">e-commerce</span>. I find one idea and carry it from the pack to the ad.</p>
     <div class="cta"><a class="btn" href="#work">See the case studies</a><a class="btn soft" href="{CV}" download>Résumé</a></div>
   </div>
-  <div class="now" id="now"><a href="work/{CASES[0]["slug"]}/">{E(CASES[0]["name"])}</a><div class="bars">{bars}</div><button type="button" class="pause" aria-label="Pause slideshow" aria-pressed="false"><svg viewBox="0 0 12 12" aria-hidden="true"><path class="p1" d="M3 2v8M9 2v8" stroke="currentColor" stroke-width="2"/><path class="p2" d="M3 1.5l7 4.5-7 4.5z" fill="currentColor"/></svg></button></div>
+  <div class="now" id="now"><a href="work/{CASES[0]["slug"]}/">{E(CASES[0].get("short", CASES[0]["name"]))}</a><div class="bars">{bars}</div><button type="button" class="pause" aria-label="Pause slideshow" aria-pressed="false"><svg viewBox="0 0 12 12" aria-hidden="true"><path class="p1" d="M3 2v8M9 2v8" stroke="currentColor" stroke-width="2"/><path class="p2" d="M3 1.5l7 4.5-7 4.5z" fill="currentColor"/></svg></button></div>
 </div></section>
 
 <section class="sec" id="work"><div class="wrap">
-  <div class="head"><h2>Case studies</h2><p>Three DTC concepts for supplement brands, then packaging, retail and identity work for five clients.</p></div>
+  <div class="head"><h2>Case studies</h2><p>Four DTC concepts for skincare and supplement brands, then packaging, retail and identity work for five clients.</p></div>
   <div class="cards">{cases}</div>
 </div></section>
 
@@ -210,7 +216,7 @@ def page():
   <div class="txt rv">
     <h2>I make product brands work on the shelf, in the feed and everywhere in between.</h2>
     <p>I’ve been a designer since 2010. I started in-house at a hospital, where I led the creative team and designed the fundraising decks. Then I spent several years as Senior Art Director and Creative Lead at an agency, leading a team of five designers on work for clients such as Santander and Cencosud.</p>
-    <p>Today I run Cross Design Studio, my brand identity practice, where five of the case studies above were made (the other three are self-initiated DTC concepts). I also design campaign and social work for a growth marketing agency. I’m looking for a remote role with a team in the US, Canada or Europe, full-time or on contract.</p>
+    <p>Today I run Cross Design Studio, my brand identity practice, where five of the case studies above were made (the other four are self-initiated DTC concepts). I also design campaign and social work for a growth marketing agency. I’m looking for a remote role with a team in the US, Canada or Europe, full-time or on contract.</p>
     <dl class="facts">
       <div><dt>10+</dt><dd>years for brands, agencies and in-house teams</dd></div>
       <div><dt>R$5M+</dt><dd>raised with the help of decks I designed</dd></div>

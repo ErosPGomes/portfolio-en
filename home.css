@@ -76,8 +76,8 @@ h2{font-size:clamp(36px,4.4vw,72px);line-height:1.02}
   .say{position:static;width:auto;margin-top:20px}
   .say h1{font-size:clamp(42px,12.4vw,88px)}
   .now{position:static;justify-content:space-between;margin-top:8px}
-  .now a{flex:1;white-space:nowrap}
-  .bars i{width:12px}
+  .now a{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .bars i{width:8px}
   .hero .wrap{display:flex;flex-direction:column}.now{order:1}.say{order:2}
   .set{right:auto;left:50%;transform:translateX(-50%)}
   .t0{left:14%;top:32%;width:62%}.t1{width:30%;top:6%}.t2{left:60%;width:36%;top:2%}.t3{left:80%;width:20%;top:54%}.t4{left:30%;width:28%}
