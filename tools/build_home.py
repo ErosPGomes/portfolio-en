@@ -8,6 +8,12 @@ LINKEDIN = "https://www.linkedin.com/in/eros-pereira-rosa/"
 CV = "assets/Erosnei_Pereira_Rosa_Resume.pdf"
 
 CASES = [
+  dict(slug="smalls", focus="100% 50%", line="House rules, written by the cat.",
+       name="Smalls Freeze-dried Puffy Bird", short="Smalls Puffy Bird", disc="Concept · 3D · Product page · Meta Ads · Email · Film", year="2026",
+       brief="A self-initiated DTC concept: Smalls' product page for its freeze-dried cat food shows the bag and two photos, with the facts inside closed accordions. Give the product a page, ads, emails and films with one idea.",
+       idea="The cat owns the house, so the cat writes the rules. Some are about living with a cat, others lead to a fact about the food.",
+       formats=["3D product", "Product page", "Desktop and mobile", "9 Meta ads", "Feed and Stories", "3 emails", "Two 15-second films", "Typeface"],
+       thumbs=[("page", "Product page"), ("ad", "Meta ad"), ("film", "Film"), ("email", "Email")]),
   dict(slug="osea", focus="70% 50%", line="A seaweed oil that finally shows the seaweed.",
        name="OSEA Undaria Algae Body Oil", short="OSEA Body Oil", disc="Concept · 3D · Amazon A+ · Meta Ads · Email", year="2026",
        brief="A self-initiated DTC concept: the Amazon page for OSEA's fragrance-free body oil never shows the seaweed or a face. Put both on the page and keep every claim cosmetic.",
@@ -114,7 +120,7 @@ def hero_sets():
     return sets, bars
 
 def case_card(i, c):
-    wide = i in (1, 4, 7)
+    wide = i in (1, 4, 7, 10)
     return f'''
 <a class="card rv{' wide' if wide else ''}" href="work/{c["slug"]}/">
   <span class="cover"><img src="assets/cases/{c["slug"]}.webp" alt="" loading="lazy" style="object-position:{c["focus"]}"></span>
@@ -145,13 +151,13 @@ def page():
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Erosnei Pereira Rosa · Graphic Designer for product brands &amp; e-commerce</title>
-<meta name="description" content="Portfolio of Erosnei Pereira Rosa, graphic designer for product brands and e-commerce: Amazon A+ pages, Meta ads, email and motion for DTC, plus packaging, brand identity and retail. Nine case studies from brief to every format. Remote, GMT-3.">
+<meta name="description" content="Portfolio of Erosnei Pereira Rosa, graphic designer for product brands and e-commerce: Amazon A+ and product pages, Meta ads, email and motion for DTC, plus packaging, brand identity and retail. Ten case studies from brief to every format. Remote, GMT-3.">
 <link rel="canonical" href="https://portfolio.erosgomes.com.br/">
 <meta property="og:title" content="Erosnei Pereira Rosa · Graphic Designer for product brands &amp; e-commerce">
-<meta property="og:description" content="Amazon A+ pages, Meta ads, packaging and brand identity for product brands. Nine case studies, from the brief to every format.">
+<meta property="og:description" content="Amazon A+ pages, Meta ads, packaging and brand identity for product brands. Ten case studies, from the brief to every format.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://portfolio.erosgomes.com.br/">
-<meta property="og:image" content="https://portfolio.erosgomes.com.br/assets/cases/osea-og.jpg">
+<meta property="og:image" content="https://portfolio.erosgomes.com.br/assets/cases/smalls-og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-48.png" sizes="48x48">
@@ -183,7 +189,7 @@ def page():
 </div></section>
 
 <section class="sec" id="work"><div class="wrap">
-  <div class="head"><h2>Case studies</h2><p>Four DTC concepts for skincare and supplement brands, then packaging, retail and identity work for five clients.</p></div>
+  <div class="head"><h2>Case studies</h2><p>Five DTC concepts for pet food, skincare and supplement brands, then packaging, retail and identity work for five clients.</p></div>
   <div class="cards">{cases}</div>
 </div></section>
 
@@ -216,7 +222,7 @@ def page():
   <div class="txt rv">
     <h2>I make product brands work on the shelf, in the feed and everywhere in between.</h2>
     <p>I’ve been a designer since 2010. I started in-house at a hospital, where I led the creative team and designed the fundraising decks. Then I spent several years as Senior Art Director and Creative Lead at an agency, leading a team of five designers on work for clients such as Santander and Cencosud.</p>
-    <p>Today I run Cross Design Studio, my brand identity practice, where five of the case studies above were made (the other four are self-initiated DTC concepts). I also design campaign and social work for a growth marketing agency. I’m looking for a remote role with a team in the US, Canada or Europe, full-time or on contract.</p>
+    <p>Today I run Cross Design Studio, my brand identity practice, where five of the case studies above were made (the other five are self-initiated DTC concepts). I also design campaign and social work for a growth marketing agency. I’m looking for a remote role with a team in the US, Canada or Europe, full-time or on contract.</p>
     <dl class="facts">
       <div><dt>10+</dt><dd>years for brands, agencies and in-house teams</dd></div>
       <div><dt>R$5M+</dt><dd>raised with the help of decks I designed</dd></div>

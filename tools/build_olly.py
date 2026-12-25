@@ -199,7 +199,7 @@ body = f"""
   <a class="rolar" href="#continua" aria-label="Scroll to see the project">Scroll to see the project<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
   <section class="abre">
     <div class="wrap">
-      <div class="folio"><a href="/#work">← Case studies</a><span>Case 02 / 09</span></div>
+      <div class="folio"><a href="/#work">← Case studies</a><span>Case 03 / 10</span></div>
       <h1>OLLY<br>Women's Multi<span class="ponto">.</span></h1>
       <div class="lede">
         <p>A redesign of OLLY's Amazon page for its women's multivitamin, extended to Meta ads, emails and three 15-second videos. I rebuilt the jar in 3D so the label stays readable from every angle.</p>

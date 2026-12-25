@@ -200,7 +200,7 @@ body = f"""
   <a class="rolar" href="#continua" aria-label="Scroll to see the project">Scroll to see the project<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
   <section class="abre">
     <div class="wrap">
-      <div class="folio"><a href="/#work">← Case studies</a><span>Case 01 / 09</span></div>
+      <div class="folio"><a href="/#work">← Case studies</a><span>Case 02 / 10</span></div>
       <h1>OSEA<br>Undaria Algae Body Oil<span class="ponto">.</span></h1>
       <div class="lede">
         <p>A redesign of OSEA's Amazon page for its fragrance-free seaweed body oil, extended to Meta ads, emails and two short films. The current page never shows the seaweed, so I gave it a board of its own.</p>
@@ -334,7 +334,7 @@ body = f"""
     <div class="wrap">
       <a class="grande" href="mailto:eros.pgomes@gmail.com">Working on a product page, ads or launch emails? Get in touch</a>
       <div class="navcase">
-        <a href="/#work">← All case studies</a><a href="/work/olly/">OLLY Women's Multi →</a>
+        <a href="/work/smalls/">← Smalls Freeze-dried Puffy Bird</a><a href="/work/olly/">OLLY Women's Multi →</a>
       </div>
     </div>
   </section>
